@@ -1,0 +1,201 @@
+dish,geo,keyword,category,category_rule,months,zero_share,zero_share_default,zero_share_fallback,usable
+Cơm trắng,VN-HN,Cơm trắng,0,fallback (sparse under 71),120,0.02,0.68,0.02,True
+Cơm trắng,VN-SG,Cơm trắng,0,fallback (sparse under 71),120,0.02,0.49,0.02,True
+Bánh mì,VN-HN,Bánh mì,71,default,120,0.0,0.0,,True
+Bánh mì,VN-SG,Bánh mì,71,default,120,0.0,0.0,,True
+Chuối,VN-HN,Chuối,71,default,120,0.0,0.0,,True
+Chuối,VN-SG,Chuối,71,default,120,0.0,0.0,,True
+Nước dừa,VN-HN,Nước dừa,71,default,120,0.0,0.0,,True
+Nước dừa,VN-SG,Nước dừa,71,default,120,0.0,0.0,,True
+Trà xanh,VN-HN,Trà xanh,71,default,120,0.0,0.0,,True
+Trà xanh,VN-SG,Trà xanh,71,default,120,0.0,0.0,,True
+Phở gà,VN-HN,Phở gà,71,default,120,0.0,0.0,,True
+Phở gà,VN-SG,Phở gà,71,default,120,0.0,0.0,,True
+Bia,VN-HN,Bia,71,default,120,0.0,0.0,,True
+Bia,VN-SG,Bia,71,default,120,0.0,0.0,,True
+Cam,VN-HN,Cam,71,default,120,0.0,0.0,,True
+Cam,VN-SG,Cam,71,default,120,0.0,0.0,,True
+Dưa hấu,VN-HN,Dưa hấu,71,default,120,0.06,0.06,,True
+Dưa hấu,VN-SG,Dưa hấu,71,default,120,0.05,0.05,,True
+Canh chua,VN-HN,Canh chua,71,default,120,0.0,0.0,,True
+Canh chua,VN-SG,Canh chua,71,default,120,0.0,0.0,,True
+Bún riêu,VN-HN,Bún riêu,71,default,120,0.0,0.0,,True
+Bún riêu,VN-SG,Bún riêu,71,default,120,0.0,0.0,,True
+Sữa đậu nành,VN-HN,Sữa đậu nành,71,default,120,0.19,0.19,,True
+Sữa đậu nành,VN-SG,Sữa đậu nành,71,default,120,0.02,0.02,,True
+Xoài,VN-HN,Xoài,71,default,120,0.0,0.0,,True
+Xoài,VN-SG,Xoài,71,default,120,0.0,0.0,,True
+Sữa chua,VN-HN,Sữa chua,71,default,120,0.0,0.0,,True
+Sữa chua,VN-SG,Sữa chua,71,default,120,0.0,0.0,,True
+Ổi,VN-HN,Ổi,71,default,120,0.07,0.07,,True
+Ổi,VN-SG,Ổi,71,default,120,0.12,0.12,,True
+Bánh cuốn,VN-HN,Bánh cuốn,71,default,120,0.0,0.0,,True
+Bánh cuốn,VN-SG,Bánh cuốn,71,default,120,0.0,0.0,,True
+Táo,VN-HN,Táo,71,default,120,0.0,0.0,,True
+Táo,VN-SG,Táo,71,default,120,0.0,0.0,,True
+Gà chiên,VN-HN,Gà chiên,71,default,120,0.0,0.0,,True
+Gà chiên,VN-SG,Gà chiên,71,default,120,0.0,0.0,,True
+Cháo gà,VN-HN,Cháo gà,71,default,120,0.0,0.0,,True
+Cháo gà,VN-SG,Cháo gà,71,default,120,0.0,0.0,,True
+Thanh long,VN-HN,Thanh long,71,default,120,0.0,0.0,,True
+Thanh long,VN-SG,Thanh long,71,default,120,0.0,0.0,,True
+Nước cam,VN-HN,Nước cam,71,default,120,0.07,0.07,,True
+Nước cam,VN-SG,Nước cam,71,default,120,0.02,0.02,,True
+Nem rán,VN-HN,Nem rán,71,default,120,0.0,0.0,,True
+Nem rán,VN-SG,Nem rán,71,default,120,0.0,0.0,,True
+Nước chanh,VN-HN,Nước chanh,71,default,120,0.0,0.0,,True
+Nước chanh,VN-SG,Nước chanh,71,default,120,0.0,0.0,,True
+Đu đủ,VN-HN,Đu đủ,71,default,120,0.0,0.0,,True
+Đu đủ,VN-SG,Đu đủ,71,default,120,0.0,0.0,,True
+Khoai lang luộc,VN-HN,Khoai lang luộc,0,fallback (sparse under 71),120,0.03,0.57,0.03,True
+Khoai lang luộc,VN-SG,Khoai lang luộc,0,fallback (sparse under 71),120,0.03,0.44,0.03,True
+Bánh tráng trộn,VN-HN,Bánh tráng trộn,71,default,120,0.0,0.0,,True
+Bánh tráng trộn,VN-SG,Bánh tráng trộn,71,default,120,0.0,0.0,,True
+Chả lụa,VN-HN,Chả lụa,0,fallback (sparse under 71),120,0.26,0.36,0.26,True
+Chả lụa,VN-SG,Chả lụa,0,fallback (sparse under 71),120,0.0,0.0,0.0,True
+Bánh canh,VN-HN,Bánh canh,71,default,120,0.0,0.0,,True
+Bánh canh,VN-SG,Bánh canh,71,default,120,0.0,0.0,,True
+Canh bí đỏ,VN-HN,Canh bí đỏ,0,fallback (sparse under 71),120,0.02,0.68,0.02,True
+Canh bí đỏ,VN-SG,Canh bí đỏ,0,fallback (sparse under 71),120,0.01,0.33,0.01,True
+Miến gà,VN-HN,Miến gà,71,default,120,0.0,0.0,,True
+Miến gà,VN-SG,Miến gà,71,default,120,0.0,0.0,,True
+Nho,VN-HN,Nho,71,default,120,0.0,0.0,,True
+Nho,VN-SG,Nho,71,default,120,0.0,0.0,,True
+Dứa,VN-HN,Dứa,71,default,120,0.0,0.0,,True
+Dứa,VN-SG,Dứa,71,default,120,0.0,0.0,,True
+Ngô luộc,VN-HN,ngô luộc,0,fallback (sparse under 71),120,0.01,0.89,0.01,True
+Ngô luộc,VN-SG,bắp luộc,0,fallback (sparse under 71),120,0.0,0.1,0.0,True
+Bánh tráng nướng,VN-HN,Bánh tráng nướng,71,default,120,0.0,0.0,,True
+Bánh tráng nướng,VN-SG,Bánh tráng nướng,71,default,120,0.0,0.0,,True
+Sữa chua uống,VN-HN,Sữa chua uống,0,fallback (sparse under 71),120,0.0,0.71,0.0,True
+Sữa chua uống,VN-SG,Sữa chua uống,0,fallback (sparse under 71),120,0.0,0.89,0.0,True
+Bún cá,VN-HN,Bún cá,71,default,120,0.0,0.0,,True
+Bún cá,VN-SG,Bún cá,71,default,120,0.0,0.0,,True
+Rượu nếp,VN-HN,Rượu nếp,71,default,120,0.0,0.0,,True
+Rượu nếp,VN-SG,Rượu nếp,71,default,120,0.0,0.0,,True
+Nhãn,VN-HN,Nhãn,71,default,120,0.0,0.0,,True
+Nhãn,VN-SG,Nhãn,71,default,120,0.0,0.0,,True
+Sinh tố xoài,VN-HN,Sinh tố xoài,0,fallback (sparse under 71),120,0.11,1.0,0.11,True
+Sinh tố xoài,VN-SG,Sinh tố xoài,0,fallback (sparse under 71),120,0.24,1.0,0.24,True
+Kem,VN-HN,Kem,71,default,120,0.0,0.0,,True
+Kem,VN-SG,Kem,71,default,120,0.0,0.0,,True
+Chè bưởi,VN-HN,Chè bưởi,71,default,120,0.0,0.0,,True
+Chè bưởi,VN-SG,Chè bưởi,71,default,120,0.0,0.0,,True
+Thịt bò xào hành tây,VN-HN,Thịt bò xào hành tây,0,fallback (sparse under 71),120,0.13,0.13,0.13,True
+Thịt bò xào hành tây,VN-SG,Thịt bò xào hành tây,0,fallback (sparse under 71),120,0.47,0.55,0.47,False
+Chè Thái,VN-HN,Chè Thái,0,fallback (sparse under 71),120,0.0,0.57,0.0,True
+Chè Thái,VN-SG,Chè Thái,0,fallback (sparse under 71),120,0.0,0.63,0.0,True
+Nước ép dưa hấu,VN-HN,Nước ép dưa hấu,0,fallback (sparse under 71),120,0.38,1.0,0.38,False
+Nước ép dưa hấu,VN-SG,Nước ép dưa hấu,0,fallback (sparse under 71),120,0.25,0.99,0.25,True
+Bún mắm,VN-HN,Bún mắm,71,default,120,0.0,0.0,,True
+Bún mắm,VN-SG,Bún mắm,71,default,120,0.0,0.0,,True
+Bánh bèo,VN-HN,Bánh bèo,71,default,120,0.0,0.0,,True
+Bánh bèo,VN-SG,Bánh bèo,71,default,120,0.0,0.0,,True
+Hạt hướng dương,VN-HN,Hạt hướng dương,0,fallback (sparse under 71),120,0.01,0.95,0.01,True
+Hạt hướng dương,VN-SG,Hạt hướng dương,0,fallback (sparse under 71),120,0.04,0.95,0.04,True
+Sầu riêng,VN-HN,Sầu riêng,71,default,120,0.0,0.0,,True
+Sầu riêng,VN-SG,Sầu riêng,71,default,120,0.0,0.0,,True
+Bánh chưng,VN-HN,Bánh chưng,71,default,120,0.0,0.0,,True
+Bánh chưng,VN-SG,Bánh chưng,71,default,120,0.0,0.0,,True
+Vải,VN-HN,Vải,71,default,120,0.0,0.0,,True
+Vải,VN-SG,Vải,71,default,120,0.0,0.0,,True
+Nem nướng,VN-HN,Nem nướng,71,default,120,0.0,0.0,,True
+Nem nướng,VN-SG,Nem nướng,71,default,120,0.0,0.0,,True
+Đậu lạc luộc,VN-HN,lạc luộc,0,fallback (sparse under 71),120,0.38,0.78,0.38,False
+Đậu lạc luộc,VN-SG,đậu phộng luộc,0,fallback (sparse under 71),120,0.23,0.79,0.23,True
+Bún ốc,VN-HN,Bún ốc,71,default,120,0.0,0.0,,True
+Bún ốc,VN-SG,Bún ốc,71,default,120,0.0,0.0,,True
+Bánh bột lọc,VN-HN,Bánh bột lọc,71,default,120,0.0,0.0,,True
+Bánh bột lọc,VN-SG,Bánh bột lọc,71,default,120,0.0,0.0,,True
+Trà đá,VN-HN,Trà đá,71,default,120,0.0,0.0,,True
+Trà đá,VN-SG,Trà đá,71,default,120,0.01,0.01,,True
+Cà phê sữa đá,VN-HN,cà phê nâu + cà phê sữa đá,0,fallback (sparse under 71),120,0.05,0.63,0.05,True
+Cà phê sữa đá,VN-SG,Cà phê sữa đá,0,fallback (sparse under 71),120,0.18,0.85,0.18,True
+Phở bò,VN-HN,Phở bò,71,default,120,0.0,0.0,,True
+Phở bò,VN-SG,Phở bò,71,default,120,0.0,0.0,,True
+Sữa tươi,VN-HN,Sữa tươi,71,default,120,0.0,0.0,,True
+Sữa tươi,VN-SG,Sữa tươi,71,default,120,0.0,0.0,,True
+Mì ăn liền,VN-HN,Mì ăn liền,0,fallback (sparse under 71),120,0.02,0.93,0.02,True
+Mì ăn liền,VN-SG,Mì ăn liền,0,fallback (sparse under 71),120,0.01,0.78,0.01,True
+Rau muống xào tỏi,VN-HN,Rau muống xào tỏi,0,fallback (sparse under 71),120,0.46,0.57,0.46,False
+Rau muống xào tỏi,VN-SG,Rau muống xào tỏi,0,fallback (sparse under 71),120,0.07,0.09,0.07,True
+Thịt kho trứng,VN-HN,Thịt kho trứng,0,fallback (sparse under 71),120,0.0,0.47,0.0,True
+Thịt kho trứng,VN-SG,Thịt kho trứng,0,fallback (sparse under 71),120,0.0,0.19,0.0,True
+Canh rau muống,VN-HN,Canh rau muống,71,default,120,0.13,0.13,,True
+Canh rau muống,VN-SG,Canh rau muống,71,default,120,0.03,0.03,,True
+Trứng chiên,VN-HN,Trứng chiên,71,default,120,0.0,0.0,,True
+Trứng chiên,VN-SG,Trứng chiên,71,default,120,0.0,0.0,,True
+Cà phê đen,VN-HN,Cà phê đen,0,fallback (sparse under 71),120,0.07,0.67,0.07,True
+Cà phê đen,VN-SG,Cà phê đen,0,fallback (sparse under 71),120,0.0,0.4,0.0,True
+Cơm tấm,VN-HN,Cơm tấm,71,default,120,0.0,0.0,,True
+Cơm tấm,VN-SG,Cơm tấm,71,default,120,0.0,0.0,,True
+Nước mía,VN-HN,Nước mía,0,fallback (sparse under 71),120,0.0,0.54,0.0,True
+Nước mía,VN-SG,Nước mía,0,fallback (sparse under 71),120,0.0,0.17,0.0,True
+Xôi,VN-HN,Xôi,71,default,120,0.0,0.0,,True
+Xôi,VN-SG,Xôi,71,default,120,0.0,0.0,,True
+Bún bò Huế,VN-HN,Bún bò Huế,71,default,120,0.0,0.0,,True
+Bún bò Huế,VN-SG,Bún bò Huế,71,default,120,0.0,0.0,,True
+Cá kho tộ,VN-HN,Cá kho tộ,71,default,120,0.0,0.0,,True
+Cá kho tộ,VN-SG,Cá kho tộ,71,default,120,0.0,0.0,,True
+Bún chả,VN-HN,Bún chả,71,default,120,0.0,0.0,,True
+Bún chả,VN-SG,Bún chả,71,default,120,0.0,0.0,,True
+Trà sữa,VN-HN,Trà sữa,71,default,120,0.0,0.0,,True
+Trà sữa,VN-SG,Trà sữa,71,default,120,0.0,0.0,,True
+Thịt heo luộc,VN-HN,thịt lợn luộc,71,default,120,0.26,0.26,,True
+Thịt heo luộc,VN-SG,Thịt heo luộc,71,default,120,0.24,0.24,,True
+Bún thịt nướng,VN-HN,Bún thịt nướng,71,default,120,0.01,0.01,,True
+Bún thịt nướng,VN-SG,Bún thịt nướng,71,default,120,0.0,0.0,,True
+Nước ngọt có ga,VN-HN,Nước ngọt có ga,0,fallback (sparse under 71),120,0.8,0.99,0.8,False
+Nước ngọt có ga,VN-SG,Nước ngọt có ga,0,fallback (sparse under 71),120,0.49,0.99,0.49,False
+Đậu hũ sốt cà chua,VN-HN,Đậu hũ sốt cà chua,0,fallback (sparse under 71),120,0.99,1.0,0.99,False
+Đậu hũ sốt cà chua,VN-SG,Đậu hũ sốt cà chua,0,fallback (sparse under 71),120,0.47,1.0,0.47,False
+Trà chanh,VN-HN,Trà chanh,71,default,120,0.0,0.0,,True
+Trà chanh,VN-SG,Trà chanh,71,default,120,0.0,0.0,,True
+Bánh xèo,VN-HN,Bánh xèo,71,default,120,0.0,0.0,,True
+Bánh xèo,VN-SG,Bánh xèo,71,default,120,0.0,0.0,,True
+Gỏi cuốn,VN-HN,Gỏi cuốn,71,default,120,0.03,0.03,,True
+Gỏi cuốn,VN-SG,Gỏi cuốn,71,default,120,0.0,0.0,,True
+Bưởi,VN-HN,Bưởi,71,default,120,0.0,0.0,,True
+Bưởi,VN-SG,Bưởi,71,default,120,0.0,0.0,,True
+Hột vịt lộn,VN-HN,trứng vịt lộn,0,fallback (sparse under 71),120,0.0,0.4,0.0,True
+Hột vịt lộn,VN-SG,Hột vịt lộn,0,fallback (sparse under 71),120,0.0,0.0,0.0,True
+Tôm rim,VN-HN,Tôm rim,71,default,120,0.01,0.01,,True
+Tôm rim,VN-SG,Tôm rim,71,default,120,0.0,0.0,,True
+Sinh tố bơ,VN-HN,Sinh tố bơ,0,fallback (sparse under 71),120,0.03,0.96,0.03,True
+Sinh tố bơ,VN-SG,Sinh tố bơ,0,fallback (sparse under 71),120,0.03,0.98,0.03,True
+Chè đậu đen,VN-HN,Chè đậu đen,0,fallback (sparse under 71),120,0.14,0.34,0.14,True
+Chè đậu đen,VN-SG,Chè đậu đen,0,fallback (sparse under 71),120,0.0,0.02,0.0,True
+Bánh mì ốp la,VN-HN,Bánh mì ốp la,0,fallback (sparse under 71),120,0.98,1.0,0.98,False
+Bánh mì ốp la,VN-SG,Bánh mì ốp la,0,fallback (sparse under 71),120,0.62,0.87,0.62,False
+Chôm chôm,VN-HN,Chôm chôm,0,fallback (sparse under 71),120,0.0,0.42,0.0,True
+Chôm chôm,VN-SG,Chôm chôm,0,fallback (sparse under 71),120,0.0,0.27,0.0,True
+Trà đào,VN-HN,Trà đào,71,default,120,0.0,0.0,,True
+Trà đào,VN-SG,Trà đào,71,default,120,0.0,0.0,,True
+Cháo thịt heo,VN-HN,Cháo thịt heo,0,fallback (sparse under 71),120,0.81,0.97,0.81,False
+Cháo thịt heo,VN-SG,Cháo thịt heo,0,fallback (sparse under 71),120,0.19,0.6,0.19,True
+Gà kho sả ớt,VN-HN,Gà kho sả ớt,0,fallback (sparse under 71),120,0.94,0.95,0.94,False
+Gà kho sả ớt,VN-SG,Gà kho sả ớt,0,fallback (sparse under 71),120,0.0,0.01,0.0,True
+Canh khổ qua nhồi thịt,VN-HN,Canh khổ qua nhồi thịt,71,default (fallback not better),120,0.99,0.99,0.99,False
+Canh khổ qua nhồi thịt,VN-SG,Canh khổ qua nhồi thịt,71,default (fallback not better),120,0.86,0.86,0.72,False
+Bánh flan,VN-HN,Bánh flan,71,default,120,0.19,0.19,,True
+Bánh flan,VN-SG,Bánh flan,71,default,120,0.0,0.0,,True
+Bánh bao,VN-HN,Bánh bao,71,default,120,0.0,0.0,,True
+Bánh bao,VN-SG,Bánh bao,71,default,120,0.0,0.0,,True
+Măng cụt,VN-HN,Măng cụt,0,fallback (sparse under 71),120,0.05,0.86,0.05,True
+Măng cụt,VN-SG,Măng cụt,0,fallback (sparse under 71),120,0.01,0.77,0.01,True
+Nước yến,VN-HN,Nước yến,0,fallback (sparse under 71),120,0.0,0.4,0.0,True
+Nước yến,VN-SG,Nước yến,0,fallback (sparse under 71),120,0.0,0.14,0.0,True
+Trà mạn,VN-HN,Trà mạn,0,fallback (sparse under 71),120,0.17,0.46,0.17,True
+Trà mạn,VN-SG,Trà mạn,0,fallback (sparse under 71),120,0.93,1.0,0.93,False
+Sữa hạt,VN-HN,Sữa hạt,71,default,120,0.06,0.06,,True
+Sữa hạt,VN-SG,Sữa hạt,71,default,120,0.03,0.03,,True
+Bánh ít,VN-HN,Bánh ít,71,default,120,0.24,0.24,,True
+Bánh ít,VN-SG,Bánh ít,71,default,120,0.0,0.0,,True
+Bún mọc,VN-HN,Bún mọc,71,default,120,0.0,0.0,,True
+Bún mọc,VN-SG,Bún mọc,71,default,120,0.0,0.0,,True
+Bánh giầy,VN-HN,Bánh giầy,71,default,120,0.12,0.12,,True
+Bánh giầy,VN-SG,Bánh giầy,71,default,120,0.23,0.23,,True
+Canh mồng tơi,VN-HN,Canh mồng tơi,71,default,120,0.08,0.08,,True
+Canh mồng tơi,VN-SG,Canh mồng tơi,71,default,120,0.03,0.03,,True
+Gỏi khô bò,VN-HN,Gỏi khô bò,0,fallback (sparse under 71),120,0.98,1.0,0.98,False
+Gỏi khô bò,VN-SG,Gỏi khô bò,0,fallback (sparse under 71),120,0.06,0.53,0.06,True

@@ -1,0 +1,3 @@
+weather,stat,p,df1,df2,vcov
+rain,2.53817698983564,0.0450033321844193,4,94,Clustered (city_ym & dish)
+heat,2.32448088342994,0.0621223616796578,4,94,Clustered (city_ym & dish)

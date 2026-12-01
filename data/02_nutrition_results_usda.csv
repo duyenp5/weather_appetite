@@ -1,0 +1,101 @@
+﻿vietnamese_name,english_name,status,query_used,matched_with,matched_food,match_score,needs_review,fdc_id,data_type,calories_kcal,protein_g,fat_g,carbohydrates_g,fiber_g,sugar_g,sodium_mg,potassium_mg,calcium_mg,iron_mg,zinc_mg,magnesium_mg,vitamin_a_mcg,vitamin_c_mg
+Cơm trắng,Steamed white rice,ok,Steamed white rice,english,"Rice, white, steamed, Chinese restaurant",1.0,False,169712.0,SR Legacy,151.0,3.2,0.27,33.9,0.9,,5.0,20.0,5.0,0.39,0.68,5.0,,
+Trà đá,Iced tea,ok,Iced tea,english,"Tea, iced, bottled, green",1.0,False,2710533.0,Survey (FNDDS),27.0,0.0,0.22,6.2,0.0,5.32,21.0,12.0,1.0,0.0,0.01,0.0,0.0,0.0
+Cà phê sữa đá,Iced coffee with condensed milk,ok,Iced coffee with condensed milk,english,"Coffee, Iced Latte, with non-dairy milk",0.75,True,2710433.0,Survey (FNDDS),24.0,1.36,0.79,2.83,0.1,1.88,28.0,83.0,65.0,0.24,0.14,22.0,28.0,0.0
+Bánh mì,Vietnamese baguette sandwich,error,,,,,False,,,,,,,,,,,,,,,,
+Phở bò,Beef phở,no_match,,,,,False,,,,,,,,,,,,,,,,
+Sữa tươi,Fresh milk,ok,Fresh milk,english,"Potato, mashed, from fresh, made with milk",1.0,False,2709496.0,Survey (FNDDS),114.0,2.15,4.07,17.6,1.2,2.13,210.0,330.0,25.0,0.28,0.3,21.0,37.0,10.1
+Mì ăn liền,Instant noodles,error,,,,,False,,,,,,,,,,,,,,,,
+Rau muống xào tỏi,Stir-fried water spinach with garlic,no_match,,,,,False,,,,,,,,,,,,,,,,
+Thịt kho trứng,Braised pork belly with eggs,no_match,,,,,False,,,,,,,,,,,,,,,,
+Canh rau muống,Water spinach soup,no_match,,,,,False,,,,,,,,,,,,,,,,
+Trứng chiên,Fried omelet,error,,,,,False,,,,,,,,,,,,,,,,
+Chuối,Banana,ok,Banana,english,"Bananas, raw",1.0,False,173944.0,SR Legacy,89.0,1.09,0.33,22.8,2.6,12.2,1.0,358.0,5.0,0.26,0.15,27.0,3.0,8.7
+Nước dừa,Fresh coconut water,ok,Fresh coconut water,english,"Coconut water, unsweetened",1.0,False,2707572.0,Survey (FNDDS),18.0,0.22,0.0,4.24,0.0,3.92,26.0,165.0,7.0,0.03,0.02,6.0,0.0,9.9
+Cà phê đen,Black coffee,no_match,,,,,False,,,,,,,,,,,,,,,,
+Trà xanh,Hot green tea,ok,Hot green tea,english,"Tea, hot, leaf, green",1.0,False,2710490.0,Survey (FNDDS),1.0,0.22,0.0,0.0,0.0,0.0,1.0,8.0,0.0,0.02,0.01,1.0,0.0,0.0
+Cơm tấm,Broken rice with grilled pork chop,no_match,,,,,False,,,,,,,,,,,,,,,,
+Phở gà,Chicken phở,no_match,,,,,False,,,,,,,,,,,,,,,,
+Nước mía,Sugarcane juice,no_match,,,,,False,,,,,,,,,,,,,,,,
+Xôi,Sticky rice,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bún bò Huế,Huế spicy beef noodle soup,no_match,,,,,False,,,,,,,,,,,,,,,,
+Cá kho tộ,Braised fish in clay pot,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bia,Beer,ok,Beer,english,Beer,1.0,False,2710616.0,Survey (FNDDS),43.0,0.46,0.0,3.55,0.0,0.0,4.0,27.0,4.0,0.02,0.01,6.0,0.0,0.0
+Bún chả,Grilled pork with rice vermicelli,no_match,,,,,False,,,,,,,,,,,,,,,,
+Trà sữa,Bubble milk tea,no_match,,,,,False,,,,,,,,,,,,,,,,
+Cam,Orange,ok,Orange,english,"Orange, raw",1.0,False,2709171.0,Survey (FNDDS),50.0,0.92,0.14,11.78,2.2,8.96,4.0,174.0,42.0,0.22,0.09,10.0,11.0,56.2
+Dưa hấu,Watermelon,ok,Watermelon,english,"Watermelon, raw",1.0,False,167765.0,SR Legacy,30.0,0.61,0.15,7.55,0.4,6.2,1.0,112.0,7.0,0.24,0.1,10.0,28.0,8.1
+Thịt heo luộc,Boiled pork slices,no_match,,,,,False,,,,,,,,,,,,,,,,
+Canh chua,Vietnamese sour soup,ok,Vietnamese sour soup,english,"Soup, hot and sour",1.0,False,2707136.0,Survey (FNDDS),39.0,2.58,1.21,4.35,0.5,0.42,376.0,55.0,19.0,0.64,0.22,9.0,9.0,0.0
+Bún riêu,Crab noodle soup,no_match,,,,,False,,,,,,,,,,,,,,,,
+Sữa đậu nành,Soy milk,ok,Soy milk,english,"Soy milk, chocolate",1.0,False,2705406.0,Survey (FNDDS),64.0,3.35,2.03,8.32,0.1,7.49,32.0,151.0,94.0,0.55,0.31,22.0,54.0,0.0
+Xoài,Mango,ok,Mango,english,"Mangos, raw",1.0,False,169910.0,SR Legacy,60.0,0.82,0.38,15.0,1.6,13.7,1.0,168.0,11.0,0.16,0.09,10.0,54.0,36.4
+Sữa chua,Yogurt,ok,Yogurt,english,"Yogurt, NFS",1.0,False,2705414.0,Survey (FNDDS),94.0,6.67,2.87,10.22,0.1,8.05,49.0,179.0,136.0,0.07,0.62,13.0,25.0,1.0
+Ổi,Guava,ok,Guava,english,"Guava, raw",1.0,False,2709238.0,Survey (FNDDS),68.0,2.55,0.95,14.32,5.4,8.92,2.0,417.0,18.0,0.26,0.23,22.0,31.0,228.3
+Bánh cuốn,Steamed rice rolls,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bún thịt nướng,Grilled pork vermicelli bowl,no_match,,,,,False,,,,,,,,,,,,,,,,
+Nước ngọt có ga,Carbonated soft drink,no_match,,,,,False,,,,,,,,,,,,,,,,
+Đậu hũ sốt cà chua,Tofu in tomato sauce,no_match,,,,,False,,,,,,,,,,,,,,,,
+Táo,Apple,ok,Apple,english,"Apple, raw",1.0,False,2709215.0,Survey (FNDDS),61.0,0.17,0.15,14.8,2.1,12.08,0.0,104.0,5.0,0.03,0.02,5.0,3.0,4.6
+Gà chiên,Fried chicken,ok,Fried chicken,english,"Rice, fried, with chicken",1.0,False,2708953.0,Survey (FNDDS),173.0,7.28,3.66,27.62,0.9,0.53,359.0,100.0,12.0,0.5,0.83,12.0,20.0,3.2
+Cháo gà,Chicken porridge,error,,,,,False,,,,,,,,,,,,,,,,
+Thanh long,Dragon fruit,ok,Dragon fruit,english,Dragon fruit,1.0,False,2709234.0,Survey (FNDDS),68.0,0.68,0.21,16.24,1.8,12.0,1.0,206.0,13.0,0.12,0.09,14.0,5.0,19.8
+Trà chanh,Lemon iced tea,error,,,,,False,,,,,,,,,,,,,,,,
+Nước cam,Fresh orange juice,ok,Fresh orange juice,english,"Babyfood, juice, orange",1.0,False,171354.0,SR Legacy,45.0,0.6,0.3,10.2,0.1,8.26,0.0,184.0,12.0,0.17,0.06,9.0,3.0,62.5
+Bánh xèo,Crispy savory pancake,error,,,,,False,,,,,,,,,,,,,,,,
+Gỏi cuốn,Fresh spring rolls,no_match,,,,,False,,,,,,,,,,,,,,,,
+Nem rán,Fried spring rolls,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bưởi,Pomelo,no_match,,,,,False,,,,,,,,,,,,,,,,
+Nước chanh,Limeade,ok,Limeade,english,"Limeade, frozen concentrate, prepared with water",1.0,False,174862.0,SR Legacy,52.0,0.0,0.0,13.8,0.0,13.3,3.0,10.0,2.0,0.0,0.01,2.0,0.0,3.1
+Đu đủ,Papaya,ok,Papaya,english,"Papayas, raw",1.0,False,169926.0,SR Legacy,43.0,0.47,0.26,10.8,1.7,7.82,8.0,182.0,20.0,0.25,0.08,21.0,47.0,60.9
+Khoai lang luộc,Boiled sweet potato,ok,Boiled sweet potato,english,"Sweet potato, boiled, fat added",1.0,False,2709703.0,Survey (FNDDS),115.0,1.58,4.53,17.14,3.0,6.0,161.0,481.0,22.0,0.4,0.34,19.0,684.0,12.4
+Bánh tráng trộn,Rice paper salad,no_match,,,,,False,,,,,,,,,,,,,,,,
+Chả lụa,Vietnamese pork sausage,ok,Vietnamese pork sausage,english,Pork sausage,1.0,False,2706191.0,Survey (FNDDS),325.0,18.53,27.25,1.42,0.0,1.09,814.0,342.0,9.0,1.2,2.45,16.0,28.0,0.0
+Hột vịt lộn,Balut (fertilized duck egg),no_match,,,,,False,,,,,,,,,,,,,,,,
+Bánh canh,Thick tapioca/rice noodle soup,error,,,,,False,,,,,,,,,,,,,,,,
+Canh bí đỏ,Pumpkin soup,ok,Pumpkin soup,english,"Soup, pumpkin",1.0,False,2709718.0,Survey (FNDDS),72.0,1.1,4.7,6.86,1.5,2.07,241.0,120.0,23.0,0.74,0.14,12.0,368.0,2.3
+Tôm rim,Caramelized shrimp,error,,,,,False,,,,,,,,,,,,,,,,
+Sinh tố bơ,Avocado smoothie,no_match,,,,,False,,,,,,,,,,,,,,,,
+Chè đậu đen,Black bean sweet soup,ok,Black bean sweet soup,english,"Restaurant, Latino, black bean soup",0.75,True,168068.0,SR Legacy,103.0,5.1,2.57,14.8,4.9,0.89,311.0,340.0,42.0,1.76,0.67,41.0,1.0,
+Bánh mì ốp la,Baguette with fried eggs,error,,,,,False,,,,,,,,,,,,,,,,
+Miến gà,Chicken glass noodle soup,error,,,,,False,,,,,,,,,,,,,,,,
+Chôm chôm,Rambutan,ok,Rambutan,english,"Rambutan, canned, syrup pack",1.0,False,168167.0,SR Legacy,82.0,0.65,0.21,20.9,0.9,,11.0,42.0,22.0,0.35,0.08,7.0,0.0,4.9
+Nho,Grapes,ok,Grapes,english,"Grapes, raw",1.0,False,2709237.0,Survey (FNDDS),83.0,0.9,0.2,19.4,0.9,16.74,5.0,224.0,10.0,0.18,0.04,8.0,3.0,3.2
+Dứa,Pineapple,ok,Pineapple,english,"Pineapple, raw",1.0,False,2346398.0,Foundation,60.1,0.461,0.211,14.1,0.935,,0.0,137.0,12.5,0.054,0.107,13.4,,58.6
+Ngô luộc,Boiled corn,ok,Boiled corn,english,"Corn, sweet, white, cooked, boiled, drained, with salt",1.0,False,168540.0,SR Legacy,97.0,3.34,1.41,21.7,2.7,7.73,253.0,252.0,2.0,0.55,0.54,31.0,0.0,6.2
+Trà đào,Peach tea,no_match,,,,,False,,,,,,,,,,,,,,,,
+Cháo thịt heo,Pork porridge,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bánh tráng nướng,Grilled rice paper,no_match,,,,,False,,,,,,,,,,,,,,,,
+Sữa chua uống,Drinking yogurt,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bún cá,Fish noodle soup,no_match,,,,,False,,,,,,,,,,,,,,,,
+Rượu nếp,Rice wine,ok,Rice wine,english,"Wine, rice",1.0,False,2710691.0,Survey (FNDDS),134.0,0.5,0.0,5.0,0.0,0.0,2.0,25.0,5.0,0.1,0.02,6.0,0.0,0.0
+Nhãn,Longan,ok,Longan,english,"Longans, raw",1.0,False,169089.0,SR Legacy,60.0,1.31,0.1,15.1,1.1,,0.0,266.0,1.0,0.13,0.05,10.0,,84.0
+Gà kho sả ớt,Braised chicken with lemongrass and chili,no_match,,,,,False,,,,,,,,,,,,,,,,
+Canh khổ qua nhồi thịt,Stuffed bitter melon soup,no_match,,,,,False,,,,,,,,,,,,,,,,
+Sinh tố xoài,Mango smoothie,ok,Mango smoothie,english,"Beverages, V8 SPLASH Smoothies, Peach Mango",1.0,False,173186.0,SR Legacy,37.0,1.22,0.0,7.76,0.0,7.35,29.0,24.0,41.0,0.15,,,,24.5
+Bánh flan,Caramel flan,ok,Caramel flan,english,"Flan, caramel custard, dry mix",1.0,False,169602.0,SR Legacy,348.0,0.0,0.0,91.6,0.0,,432.0,153.0,24.0,0.08,0.04,0.0,0.0,0.0
+Kem,Ice cream,ok,Ice cream,english,"Ice cream, NFS",1.0,False,2705629.0,Survey (FNDDS),221.0,3.57,11.3,26.36,0.8,22.86,90.0,203.0,124.0,0.3,0.72,16.0,112.0,0.6
+Bánh bao,Steamed pork bun,no_match,,,,,False,,,,,,,,,,,,,,,,
+Măng cụt,Mangosteen,ok,Mangosteen,english,"Mangosteen, canned, syrup pack",1.0,False,169090.0,SR Legacy,73.0,0.41,0.58,17.9,1.8,,7.0,48.0,12.0,0.3,0.21,13.0,2.0,2.9
+Bún mắm,Fermented fish noodle soup,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bánh bèo,Steamed rice cakes,no_match,,,,,False,,,,,,,,,,,,,,,,
+Hạt hướng dương,Roasted sunflower seeds,ok,Roasted sunflower seeds,english,"Seeds, sunflower seed kernels, dry roasted, with salt added",1.0,False,325524.0,Foundation,612.0,21.0,56.1,17.1,10.3,,532.0,689.0,78.0,5.21,6.0,358.0,1.0,0.0
+Sầu riêng,Durian,ok,Durian,english,"Durian, raw or frozen",1.0,False,168192.0,SR Legacy,147.0,1.47,5.33,27.1,3.8,,2.0,436.0,6.0,0.43,0.28,30.0,2.0,19.7
+Nước yến,Bird's nest drink,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bánh chưng,Square glutinous rice cake,ok,Square glutinous rice cake,english,Cake made with glutinous rice,0.75,True,2708345.0,Survey (FNDDS),279.0,2.49,6.51,53.57,0.7,31.12,36.0,85.0,23.0,0.52,0.49,16.0,0.0,0.3
+Trà mạn,Steeped black tea,error,,,,,False,,,,,,,,,,,,,,,,
+Vải,Lychee,ok,Lychee,english,Lychee,1.0,False,2709240.0,Survey (FNDDS),66.0,0.83,0.44,16.53,1.3,15.23,1.0,171.0,5.0,0.31,0.07,10.0,0.0,71.5
+Nem nướng,Grilled pork sausage,error,,,,,False,,,,,,,,,,,,,,,,
+Sữa hạt,Nut milk,no_match,,,,,False,,,,,,,,,,,,,,,,
+Đậu lạc luộc,Boiled peanuts,ok,Boiled peanuts,english,"Peanuts, boiled",1.0,False,2707513.0,Survey (FNDDS),318.0,13.5,22.01,21.26,8.8,2.47,751.0,180.0,55.0,1.01,1.83,102.0,0.0,0.0
+Bánh ít,Pyramid sticky rice dumpling,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bún ốc,Snail noodle soup,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bún mọc,Pork ball noodle soup,no_match,,,,,False,,,,,,,,,,,,,,,,
+Bánh bột lọc,Tapioca dumplings,error,,,,,False,,,,,,,,,,,,,,,,
+Chè bưởi,Pomelo sweet soup,error,,,,,False,,,,,,,,,,,,,,,,
+Bánh giầy,Round sticky rice cake,no_match,,,,,False,,,,,,,,,,,,,,,,
+Thịt bò xào hành tây,Stir-fried beef with onions,ok,Stir-fried beef with onions,english,Stir fried beef and vegetables in soy sauce,0.75,True,2706751.0,Survey (FNDDS),102.0,10.73,4.81,4.44,1.0,2.58,338.0,241.0,21.0,1.24,1.66,18.0,26.0,3.2
+Canh mồng tơi,Malabar spinach soup,error,,,,,False,,,,,,,,,,,,,,,,
+Chè Thái,Thai-style dessert soup,no_match,,,,,False,,,,,,,,,,,,,,,,
+Nước ép dưa hấu,Watermelon juice,ok,Watermelon juice,english,"Watermelon juice, 100%",1.0,False,2709333.0,Survey (FNDDS),30.0,0.61,0.15,7.55,0.4,6.2,1.0,112.0,7.0,0.24,0.1,10.0,28.0,8.1
+Gỏi khô bò,Green papaya salad with dried beef,no_match,,,,,False,,,,,,,,,,,,,,,,

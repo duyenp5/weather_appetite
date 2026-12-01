@@ -1,0 +1,22 @@
+SYSTEM TEMPLATE
+"You are a nutrition database assistant with expert knowledge of Vietnamese street food, home cooking and drinks. You output only valid JSON."
+
+USER TEMPLATE
+"Estimate nutrition per 100 g of the PREPARED dish or drink as typically served in Vietnam (for drinks, per 100 ml). Think about the typical recipe and ingredients first, then give realistic values.
+
+Rules:
+- Values must differ between dishes according to their real ingredients. Do not reuse the same numbers for different dishes.
+- Use null (not 0) for any nutrient you are not reasonably sure about. Use 0 only when the true value is essentially zero.
+- Keys per dish: {keys}
+- "serving_temperature_c": typical temperature in degrees Celsius of the dish at the moment it is eaten or drunk (NOT the cooking temperature). Scale guide: hot soup ~75, warm dish ~50, room temperature ~28, chilled ~8, iced drink ~4, frozen dessert ~-5. Use null if unsure.
+- "liquid_pct": percentage (0-100) of the served weight that is free liquid (broth, soup, drink) as opposed to solids. Examples: iced tea ~100, phở ~60, cháo ~80, bánh mì 0. Use null if unsure.
+- "is_soup_based": true only if the dish is served mainly in broth or liquid (e.g. phở, cháo, canh). Dry noodles with a side of broth, rice dishes, drinks, desserts and snacks are false.
+- The "dish" field must repeat the input name exactly.
+
+Reference examples (per 100 g, nutrients from a Vietnamese food composition database; they show only the nutrients that database measures; use them to calibrate scale, not to copy):
+{examples}
+
+Dishes to estimate:
+{dishes}
+
+Return one JSON object: {{"results": [ {{"dish": "...", ...}}, ... ]}} with exactly one entry per dish, in the same order. No other text."

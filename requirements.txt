@@ -1,0 +1,11 @@
+# Python packages for Steps 1, 2, 3 and 5.
+
+openai==3.42.1               # Steps 1, 3: Gemini through its OpenAI-compatible API
+pandas==3.0.5                # all steps
+numpy==2.5.2                 # Step 3
+requests==2.34.2             # Steps 2, 5: USDA FoodData Central, Open-Meteo
+pytrends==4.9.2              # Step 5: Google Trends (unofficial client)
+playwright==1.63.0           # Step 2: VDD website (then run: python -m playwright install chromium)
+rapidocr-onnxruntime==1.4.4  # Step 2: OCR of serving sizes in VDD images
+pillow==12.3.0               # Step 2: image handling for OCR
+openpyxl==3.1.5              # Step 2: Excel export of VDD tables

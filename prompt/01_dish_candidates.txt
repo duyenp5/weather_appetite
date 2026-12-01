@@ -1,0 +1,22 @@
+SYSTEM TEMPLATE
+"You are an expert on everyday food and drink consumption in Vietnam. You output only valid JSON
+
+USER TEMPLATE
+"List the {ASK_FOR} foods and drinks most commonly consumed in everyday life in Vietnam today, ordered from most to least commonly consumed.
+
+The list should represent the whole population. Weigh each age group by its share of the population:
+{shares}
+    {
+        "children aged 0-14": 22.4,
+        "aged 15-24": 13.9,
+        "aged 25-39": 22.3,
+        "aged 40-59": 26.4,
+        "aged 60 and over": 15.0,
+    }
+Rules:
+- Include foods and drinks consumed as they are, not only prepared dishes. Exclude cooking ingredients and condiments that are not eaten on their own, plain water, breast milk and infant formula.
+- Use generic names, not brand names.
+- Use the common Vietnamese name with diacritics, and give a short English name.
+- No duplicates or near-duplicates.
+
+Return one JSON object: {{"items": [{{"dish": "...", "english_name": "...", "type": "food or drink"}}, ...]}}. No other text."

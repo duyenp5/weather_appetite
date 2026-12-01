@@ -1,0 +1,101 @@
+rank,dish,english_name,type,runs_present,model
+1,Cơm trắng,Steamed white rice,food,1,models/gemini-3.5-flash
+2,Trà đá,Iced tea,drink,1,models/gemini-3.5-flash
+3,Cà phê sữa đá,Iced coffee with condensed milk,drink,1,models/gemini-3.5-flash
+4,Bánh mì,Vietnamese baguette sandwich,food,1,models/gemini-3.5-flash
+5,Phở bò,Beef phở,food,1,models/gemini-3.5-flash
+6,Sữa tươi,Fresh milk,drink,1,models/gemini-3.5-flash
+7,Mì ăn liền,Instant noodles,food,1,models/gemini-3.5-flash
+8,Rau muống xào tỏi,Stir-fried water spinach with garlic,food,1,models/gemini-3.5-flash
+9,Thịt kho trứng,Braised pork belly with eggs,food,1,models/gemini-3.5-flash
+10,Canh rau muống,Water spinach soup,food,1,models/gemini-3.5-flash
+11,Trứng chiên,Fried omelet,food,1,models/gemini-3.5-flash
+12,Chuối,Banana,food,1,models/gemini-3.5-flash
+13,Nước dừa,Fresh coconut water,drink,1,models/gemini-3.5-flash
+14,Cà phê đen,Black coffee,drink,1,models/gemini-3.5-flash
+15,Trà xanh,Hot green tea,drink,1,models/gemini-3.5-flash
+16,Cơm tấm,Broken rice with grilled pork chop,food,1,models/gemini-3.5-flash
+17,Phở gà,Chicken phở,food,1,models/gemini-3.5-flash
+18,Nước mía,Sugarcane juice,drink,1,models/gemini-3.5-flash
+19,Xôi,Sticky rice,food,1,models/gemini-3.5-flash
+20,Bún bò Huế,Huế spicy beef noodle soup,food,1,models/gemini-3.5-flash
+21,Cá kho tộ,Braised fish in clay pot,food,1,models/gemini-3.5-flash
+22,Bia,Beer,drink,1,models/gemini-3.5-flash
+23,Bún chả,Grilled pork with rice vermicelli,food,1,models/gemini-3.5-flash
+24,Trà sữa,Bubble milk tea,drink,1,models/gemini-3.5-flash
+25,Cam,Orange,food,1,models/gemini-3.5-flash
+26,Dưa hấu,Watermelon,food,1,models/gemini-3.5-flash
+27,Thịt heo luộc,Boiled pork slices,food,1,models/gemini-3.5-flash
+28,Canh chua,Vietnamese sour soup,food,1,models/gemini-3.5-flash
+29,Bún riêu,Crab noodle soup,food,1,models/gemini-3.5-flash
+30,Sữa đậu nành,Soy milk,drink,1,models/gemini-3.5-flash
+31,Xoài,Mango,food,1,models/gemini-3.5-flash
+32,Sữa chua,Yogurt,food,1,models/gemini-3.5-flash
+33,Ổi,Guava,food,1,models/gemini-3.5-flash
+34,Bánh cuốn,Steamed rice rolls,food,1,models/gemini-3.5-flash
+35,Bún thịt nướng,Grilled pork vermicelli bowl,food,1,models/gemini-3.5-flash
+36,Nước ngọt có ga,Carbonated soft drink,drink,1,models/gemini-3.5-flash
+37,Đậu hũ sốt cà chua,Tofu in tomato sauce,food,1,models/gemini-3.5-flash
+38,Táo,Apple,food,1,models/gemini-3.5-flash
+39,Gà chiên,Fried chicken,food,1,models/gemini-3.5-flash
+40,Cháo gà,Chicken porridge,food,1,models/gemini-3.5-flash
+41,Thanh long,Dragon fruit,food,1,models/gemini-3.5-flash
+42,Trà chanh,Lemon iced tea,drink,1,models/gemini-3.5-flash
+43,Nước cam,Fresh orange juice,drink,1,models/gemini-3.5-flash
+44,Bánh xèo,Crispy savory pancake,food,1,models/gemini-3.5-flash
+45,Gỏi cuốn,Fresh spring rolls,food,1,models/gemini-3.5-flash
+46,Nem rán,Fried spring rolls,food,1,models/gemini-3.5-flash
+47,Bưởi,Pomelo,food,1,models/gemini-3.5-flash
+48,Nước chanh,Limeade,drink,1,models/gemini-3.5-flash
+49,Đu đủ,Papaya,food,1,models/gemini-3.5-flash
+50,Khoai lang luộc,Boiled sweet potato,food,1,models/gemini-3.5-flash
+51,Bánh tráng trộn,Rice paper salad,food,1,models/gemini-3.5-flash
+52,Chả lụa,Vietnamese pork sausage,food,1,models/gemini-3.5-flash
+53,Hột vịt lộn,Balut (fertilized duck egg),food,1,models/gemini-3.5-flash
+54,Bánh canh,Thick tapioca/rice noodle soup,food,1,models/gemini-3.5-flash
+55,Canh bí đỏ,Pumpkin soup,food,1,models/gemini-3.5-flash
+56,Tôm rim,Caramelized shrimp,food,1,models/gemini-3.5-flash
+57,Sinh tố bơ,Avocado smoothie,drink,1,models/gemini-3.5-flash
+58,Chè đậu đen,Black bean sweet soup,food,1,models/gemini-3.5-flash
+59,Bánh mì ốp la,Baguette with fried eggs,food,1,models/gemini-3.5-flash
+60,Miến gà,Chicken glass noodle soup,food,1,models/gemini-3.5-flash
+61,Chôm chôm,Rambutan,food,1,models/gemini-3.5-flash
+62,Nho,Grapes,food,1,models/gemini-3.5-flash
+63,Dứa,Pineapple,food,1,models/gemini-3.5-flash
+64,Ngô luộc,Boiled corn,food,1,models/gemini-3.5-flash
+65,Trà đào,Peach tea,drink,1,models/gemini-3.5-flash
+66,Cháo thịt heo,Pork porridge,food,1,models/gemini-3.5-flash
+67,Bánh tráng nướng,Grilled rice paper,food,1,models/gemini-3.5-flash
+68,Sữa chua uống,Drinking yogurt,drink,1,models/gemini-3.5-flash
+69,Bún cá,Fish noodle soup,food,1,models/gemini-3.5-flash
+70,Rượu nếp,Rice wine,drink,1,models/gemini-3.5-flash
+71,Nhãn,Longan,food,1,models/gemini-3.5-flash
+72,Gà kho sả ớt,Braised chicken with lemongrass and chili,food,1,models/gemini-3.5-flash
+73,Canh khổ qua nhồi thịt,Stuffed bitter melon soup,food,1,models/gemini-3.5-flash
+74,Sinh tố xoài,Mango smoothie,drink,1,models/gemini-3.5-flash
+75,Bánh flan,Caramel flan,food,1,models/gemini-3.5-flash
+76,Kem,Ice cream,food,1,models/gemini-3.5-flash
+77,Bánh bao,Steamed pork bun,food,1,models/gemini-3.5-flash
+78,Măng cụt,Mangosteen,food,1,models/gemini-3.5-flash
+79,Bún mắm,Fermented fish noodle soup,food,1,models/gemini-3.5-flash
+80,Bánh bèo,Steamed rice cakes,food,1,models/gemini-3.5-flash
+81,Hạt hướng dương,Roasted sunflower seeds,food,1,models/gemini-3.5-flash
+82,Sầu riêng,Durian,food,1,models/gemini-3.5-flash
+83,Nước yến,Bird's nest drink,drink,1,models/gemini-3.5-flash
+84,Bánh chưng,Square glutinous rice cake,food,1,models/gemini-3.5-flash
+85,Trà mạn,Steeped black tea,drink,1,models/gemini-3.5-flash
+86,Vải,Lychee,food,1,models/gemini-3.5-flash
+87,Nem nướng,Grilled pork sausage,food,1,models/gemini-3.5-flash
+88,Sữa hạt,Nut milk,drink,1,models/gemini-3.5-flash
+89,Đậu lạc luộc,Boiled peanuts,food,1,models/gemini-3.5-flash
+90,Bánh ít,Pyramid sticky rice dumpling,food,1,models/gemini-3.5-flash
+91,Bún ốc,Snail noodle soup,food,1,models/gemini-3.5-flash
+92,Bún mọc,Pork ball noodle soup,food,1,models/gemini-3.5-flash
+93,Bánh bột lọc,Tapioca dumplings,food,1,models/gemini-3.5-flash
+94,Chè bưởi,Pomelo sweet soup,food,1,models/gemini-3.5-flash
+95,Bánh giầy,Round sticky rice cake,food,1,models/gemini-3.5-flash
+96,Thịt bò xào hành tây,Stir-fried beef with onions,food,1,models/gemini-3.5-flash
+97,Canh mồng tơi,Malabar spinach soup,food,1,models/gemini-3.5-flash
+98,Chè Thái,Thai-style dessert soup,food,1,models/gemini-3.5-flash
+99,Nước ép dưa hấu,Watermelon juice,drink,1,models/gemini-3.5-flash
+100,Gỏi khô bò,Green papaya salad with dried beef,food,1,models/gemini-3.5-flash

@@ -1,0 +1,9 @@
+var,PC1,PC2
+log_kcal,-0.35,0.19
+protein_share,-0.39,-0.03
+fat_share,-0.43,0
+sugar_share,0.35,0.33
+sodium_mg,-0.44,-0.2
+potassium_mg,-0.27,0.58
+calcium_mg,-0.37,0.22
+vitamin_c_mg,0.13,0.66

@@ -1,0 +1,39 @@
+# ---- Secrets -------------------------------------------------------------
+.env
+.env.*
+*.key
+*secret*
+
+# ---- Notebooks --------------------------------------------------------------
+# The .py scripts in scripts/ are the canonical code. Notebook copies and
+# checkpoints can hold outputs with API keys or request URLs, so they are
+# kept out of the repository.
+*.ipynb
+.ipynb_checkpoints/
+.jupyter/
+
+# ---- Python -------------------------------------------------------------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ---- R ------------------------------------------------------------------
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+renv/staging/
+renv/local/
+renv/python/
+
+# ---- Quarto (paper) -------------------------------------------------------
+.quarto/
+paper/*_files/
+paper/*.log
+paper/*.aux
+paper/*.tex
+
+# ---- macOS ----------------------------------------------------------------
+.DS_Store

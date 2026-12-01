@@ -1,0 +1,367 @@
+dish,dish_en,city,cluster_name,keyword,category,weather,pct,se,p,q
+Bia,Beer,ha_noi,Light cold drinks,Bia,71,rain,-0.612834608285978,1.1153859274703,0.584008364588272,0.835931625354699
+Bia,Beer,ha_noi,Light cold drinks,Bia,71,heat,0.594741864909133,1.01890106746438,0.560814054343977,0.835694163432893
+Bánh bao,Steamed pork bun,ha_noi,Savory solid food,Bánh bao,71,rain,2.23422509611054,0.78559171066785,0.00546655180031135,0.250094744864244
+Bánh bao,Steamed pork bun,ha_noi,Savory solid food,Bánh bao,71,heat,-0.322530870914909,0.51065838977004,0.529182520419048,0.820352639704925
+Bánh bèo,Steamed rice cakes,ha_noi,Savory solid food,Bánh bèo,71,rain,0.4553712857749,1.79036580459386,0.79978430730394,0.939208910543419
+Bánh bèo,Steamed rice cakes,ha_noi,Savory solid food,Bánh bèo,71,heat,-0.124308171628979,1.02964240729282,0.904163011717673,0.956426769620429
+Bánh bột lọc,Tapioca dumplings,ha_noi,Savory solid food,Bánh bột lọc,71,rain,2.37770403713093,0.974163013913401,0.0165291314313465,0.38048336775805
+Bánh bột lọc,Tapioca dumplings,ha_noi,Savory solid food,Bánh bột lọc,71,heat,-0.9433669952135,0.831357716084617,0.259373534375116,0.739776648484524
+Bánh canh,Thick tapioca/rice noodle soup,ha_noi,Hot soup-based dishes,Bánh canh,71,rain,0.244004323783078,0.98954619272017,0.805769393198453,0.939208910543419
+Bánh canh,Thick tapioca/rice noodle soup,ha_noi,Hot soup-based dishes,Bánh canh,71,heat,0.234376569820441,0.788365884447453,0.766897941566621,0.895673261392568
+Bánh chưng,Square glutinous rice cake,ha_noi,Savory solid food,Bánh chưng,71,rain,-2.05034545103287,1.8496250957522,0.270465734670547,0.678016841708358
+Bánh chưng,Square glutinous rice cake,ha_noi,Savory solid food,Bánh chưng,71,heat,-1.50227929329531,1.35101577559245,0.26898999216898,0.739776648484524
+Bánh cuốn,Steamed rice rolls,ha_noi,Savory solid food,Bánh cuốn,71,rain,0.442678911770834,1.02309818605696,0.666234962168643,0.896477927035747
+Bánh cuốn,Steamed rice rolls,ha_noi,Savory solid food,Bánh cuốn,71,heat,0.0425006836417905,0.680827488590139,0.950356900381825,0.97384119925334
+Bánh flan,Caramel flan,ha_noi,Sweet/milky drinks & desserts,Bánh flan,71,rain,16.8853201420164,6.82085728471497,0.0150937396918942,0.38048336775805
+Bánh flan,Caramel flan,ha_noi,Sweet/milky drinks & desserts,Bánh flan,71,heat,-6.97571180047117,3.88320100885739,0.0756460673245845,0.674998536618371
+Bánh giầy,Round sticky rice cake,ha_noi,Savory solid food,Bánh giầy,71,rain,-12.8337681237679,8.70783960210802,0.14387175598935,0.551809509792028
+Bánh giầy,Round sticky rice cake,ha_noi,Savory solid food,Bánh giầy,71,heat,-2.19501081646147,3.89130032956111,0.574042036230411,0.835694163432893
+Bánh mì,Vietnamese baguette sandwich,ha_noi,Savory solid food,Bánh mì,71,rain,0.680344683366654,0.644485283957117,0.293838187111289,0.686093247263789
+Bánh mì,Vietnamese baguette sandwich,ha_noi,Savory solid food,Bánh mì,71,heat,-0.734333389196164,0.613625245403359,0.234427926539248,0.739776648484524
+Bánh tráng nướng,Grilled rice paper,ha_noi,Savory solid food,Bánh tráng nướng,71,rain,-0.36863714992132,1.79967862957072,0.838143936680535,0.953846784199367
+Bánh tráng nướng,Grilled rice paper,ha_noi,Savory solid food,Bánh tráng nướng,71,heat,-1.382214158565,1.17517034443057,0.242492315868783,0.739776648484524
+Bánh tráng trộn,Rice paper salad,ha_noi,Savory solid food,Bánh tráng trộn,71,rain,0.00764162718449764,0.852041277791945,0.992863186112712,0.997077439732331
+Bánh tráng trộn,Rice paper salad,ha_noi,Savory solid food,Bánh tráng trộn,71,heat,-0.919186089602058,0.830126455550955,0.270996430112827,0.739776648484524
+Bánh xèo,Crispy savory pancake,ha_noi,Savory solid food,Bánh xèo,71,rain,0.819330318400489,0.954240596005106,0.392734235520743,0.733371072451999
+Bánh xèo,Crispy savory pancake,ha_noi,Savory solid food,Bánh xèo,71,heat,-0.441939186030012,0.842001677889507,0.600911125797176,0.851385406284645
+Bánh ít,Pyramid sticky rice dumpling,ha_noi,Savory solid food,Bánh ít,71,rain,15.9347802419793,9.16073438326466,0.0852262996924669,0.525830964021821
+Bánh ít,Pyramid sticky rice dumpling,ha_noi,Savory solid food,Bánh ít,71,heat,-12.2439995142777,8.38857745039726,0.147732919833929,0.693324412110513
+Bún bò Huế,Huế spicy beef noodle soup,ha_noi,Hot soup-based dishes,Bún bò Huế,71,rain,1.49736714328555,1.15112706229709,0.19651235533537,0.584595021339042
+Bún bò Huế,Huế spicy beef noodle soup,ha_noi,Hot soup-based dishes,Bún bò Huế,71,heat,-0.938512760940868,0.766210446805916,0.223682544036284,0.739776648484524
+Bún chả,Grilled pork with rice vermicelli,ha_noi,Savory solid food,Bún chả,71,rain,-0.861512676539455,1.23259220556094,0.486312946081757,0.769474288716194
+Bún chả,Grilled pork with rice vermicelli,ha_noi,Savory solid food,Bún chả,71,heat,1.06839357002187,0.891779484716566,0.233910828920185,0.739776648484524
+Bún cá,Fish noodle soup,ha_noi,Hot soup-based dishes,Bún cá,71,rain,0.807218588469831,1.21926550898963,0.509556994306512,0.790245169136371
+Bún cá,Fish noodle soup,ha_noi,Hot soup-based dishes,Bún cá,71,heat,-1.05850591990556,0.921392338648662,0.253548695135572,0.739776648484524
+Bún mắm,Fermented fish noodle soup,ha_noi,Hot soup-based dishes,Bún mắm,71,rain,0.463952214155803,1.3764341273587,0.736816907563677,0.92008463016266
+Bún mắm,Fermented fish noodle soup,ha_noi,Hot soup-based dishes,Bún mắm,71,heat,0.621248043054341,0.927711499629888,0.504718406383286,0.814832332242535
+Bún mọc,Pork ball noodle soup,ha_noi,Hot soup-based dishes,Bún mọc,71,rain,-2.0750810569875,1.24831273881263,0.0997822113223685,0.525830964021821
+Bún mọc,Pork ball noodle soup,ha_noi,Hot soup-based dishes,Bún mọc,71,heat,-0.789529757836639,0.98097746688367,0.42294312561583,0.788469904962203
+Bún riêu,Crab noodle soup,ha_noi,Hot soup-based dishes,Bún riêu,71,rain,0.139182823564492,1.34264930727747,0.917657775318557,0.982139538822076
+Bún riêu,Crab noodle soup,ha_noi,Hot soup-based dishes,Bún riêu,71,heat,-0.198325904780489,0.855397892346639,0.817156782215561,0.917421418070231
+Bún thịt nướng,Grilled pork vermicelli bowl,ha_noi,Savory solid food,Bún thịt nướng,71,rain,0.578569035201547,2.84295740914011,0.839176678995072,0.953846784199367
+Bún thịt nướng,Grilled pork vermicelli bowl,ha_noi,Savory solid food,Bún thịt nướng,71,heat,3.84791606472827,3.76298581656261,0.309135711018659,0.739776648484524
+Bún ốc,Snail noodle soup,ha_noi,Hot soup-based dishes,Bún ốc,71,rain,-1.51962147688677,1.32423322696391,0.25406738670946,0.664204739540446
+Bún ốc,Snail noodle soup,ha_noi,Hot soup-based dishes,Bún ốc,71,heat,-0.172837931389617,0.981772533710523,0.86063587153057,0.937991055655152
+Bưởi,Pomelo,ha_noi,Fruit & plain starch,Bưởi,71,rain,-1.47154690979732,1.5741882599647,0.352288001426525,0.719467577286868
+Bưởi,Pomelo,ha_noi,Fruit & plain starch,Bưởi,71,heat,1.40489614831879,0.644910343544321,0.0318747509293473,0.486089951672547
+Cam,Orange,ha_noi,Fruit & plain starch,Cam,71,rain,1.75835995609479,1.42351950045067,0.21982702446561,0.593938429770205
+Cam,Orange,ha_noi,Fruit & plain starch,Cam,71,heat,-0.0464028532666418,0.971872855790501,0.962020124048693,0.97384119925334
+Canh bí đỏ,Pumpkin soup,ha_noi,Hot soup-based dishes,Canh bí đỏ,0,rain,2.36389657970677,4.07684684217419,0.563413428392504,0.824837259166626
+Canh bí đỏ,Pumpkin soup,ha_noi,Hot soup-based dishes,Canh bí đỏ,0,heat,6.1620746109697,4.06736008170956,0.133126402301164,0.693324412110513
+Canh chua,Vietnamese sour soup,ha_noi,Hot soup-based dishes,Canh chua,71,rain,0.825604982774714,0.821006357852714,0.317189056573901,0.699344546421975
+Canh chua,Vietnamese sour soup,ha_noi,Hot soup-based dishes,Canh chua,71,heat,0.707196336760633,0.742453585821891,0.343280009495792,0.751429740753789
+Canh mồng tơi,Malabar spinach soup,ha_noi,Hot soup-based dishes,Canh mồng tơi,71,rain,-0.0645992604316831,3.29809338475295,0.984414469889615,0.997077439732331
+Canh mồng tơi,Malabar spinach soup,ha_noi,Hot soup-based dishes,Canh mồng tơi,71,heat,5.88367178491421,4.07849646678118,0.15245483603293,0.693324412110513
+Canh rau muống,Water spinach soup,ha_noi,Hot soup-based dishes,Canh rau muống,71,rain,16.0893170594971,7.36962881393651,0.0315118053614178,0.384444025409297
+Canh rau muống,Water spinach soup,ha_noi,Hot soup-based dishes,Canh rau muống,71,heat,15.8692843122216,5.86714939886967,0.00811502929517556,0.247508393502855
+Chuối,Banana,ha_noi,Fruit & plain starch,Chuối,71,rain,1.40958269113639,0.968941919416407,0.149065597143762,0.551809509792028
+Chuối,Banana,ha_noi,Fruit & plain starch,Chuối,71,heat,0.249604846382929,0.616777615446776,0.686623488322254,0.89069593497323
+Cháo gà,Chicken porridge,ha_noi,Hot soup-based dishes,Cháo gà,71,rain,3.43549955205559,1.53046429381793,0.0271297758697081,0.38048336775805
+Cháo gà,Chicken porridge,ha_noi,Hot soup-based dishes,Cháo gà,71,heat,-0.720564732232363,0.94265198504204,0.446542579856719,0.793371768094948
+Chè bưởi,Pomelo sweet soup,ha_noi,Sweet/milky drinks & desserts,Chè bưởi,71,rain,0.152821137242209,2.49673497093722,0.951323198119777,0.997077439732331
+Chè bưởi,Pomelo sweet soup,ha_noi,Sweet/milky drinks & desserts,Chè bưởi,71,heat,2.1120069266761,1.17682660727873,0.0759217618563641,0.674998536618371
+Chè Thái,Thai-style dessert soup,ha_noi,Sweet/milky drinks & desserts,Chè Thái,0,rain,0.170439069995588,1.20373648506861,0.887705554592276,0.975437497258885
+Chè Thái,Thai-style dessert soup,ha_noi,Sweet/milky drinks & desserts,Chè Thái,0,heat,1.43792170953582,0.882588923677544,0.10661567747374,0.674998536618371
+Chè đậu đen,Black bean sweet soup,ha_noi,Sweet/milky drinks & desserts,Chè đậu đen,0,rain,1.19711964868241,3.75559891429589,0.750618751245116,0.92008463016266
+Chè đậu đen,Black bean sweet soup,ha_noi,Sweet/milky drinks & desserts,Chè đậu đen,0,heat,2.51088986349333,2.67066426279924,0.349537925755065,0.751429740753789
+Chôm chôm,Rambutan,ha_noi,Fruit & plain starch,Chôm chôm,0,rain,1.34600652939733,1.80620207770871,0.458001820299018,0.769474288716194
+Chôm chôm,Rambutan,ha_noi,Fruit & plain starch,Chôm chôm,0,heat,0.546618501958538,1.21322840501776,0.653352329994523,0.885655380659243
+Chả lụa,Vietnamese pork sausage,ha_noi,Savory solid food,Chả lụa,0,rain,1.30573512626875,13.9330615387101,0.925535116348028,0.982139538822076
+Chả lụa,Vietnamese pork sausage,ha_noi,Savory solid food,Chả lụa,0,heat,-10.6391709554937,9.57651866918467,0.269417326659045,0.739776648484524
+Cà phê sữa đá,Iced coffee with condensed milk,ha_noi,Sweet/milky drinks & desserts,cà phê nâu + cà phê sữa đá,0,rain,-6.69979446422435,5.31090452102336,0.210244344195524,0.593938429770205
+Cà phê sữa đá,Iced coffee with condensed milk,ha_noi,Sweet/milky drinks & desserts,cà phê nâu + cà phê sữa đá,0,heat,1.39206104613843,4.31498103873896,0.747706208058922,0.895673261392568
+Cà phê đen,Black coffee,ha_noi,Light cold drinks,Cà phê đen,0,rain,-10.5769798166775,5.37715354367899,0.0521291659665212,0.444134783278994
+Cà phê đen,Black coffee,ha_noi,Light cold drinks,Cà phê đen,0,heat,-17.0250592208712,6.02337647966982,0.00574919545642023,0.210420553704981
+Cá kho tộ,Braised fish in clay pot,ha_noi,Savory solid food,Cá kho tộ,71,rain,2.60739700983361,1.66488409375421,0.120682516332877,0.525830964021821
+Cá kho tộ,Braised fish in clay pot,ha_noi,Savory solid food,Cá kho tộ,71,heat,-1.33144671243046,0.979212996987017,0.177173982191114,0.693324412110513
+Cơm trắng,Steamed white rice,ha_noi,Fruit & plain starch,Cơm trắng,0,rain,1.08768509564046,3.37027373697659,0.747617234776887,0.92008463016266
+Cơm trắng,Steamed white rice,ha_noi,Fruit & plain starch,Cơm trắng,0,heat,7.21287332579649,3.91153940106888,0.0683334156241883,0.674998536618371
+Cơm tấm,Broken rice with grilled pork chop,ha_noi,Savory solid food,Cơm tấm,71,rain,-0.399842438091725,1.39436682797304,0.774930603545961,0.93408203100648
+Cơm tấm,Broken rice with grilled pork chop,ha_noi,Savory solid food,Cơm tấm,71,heat,0.344738200244099,1.0086137472338,0.733268814341288,0.895673261392568
+Dưa hấu,Watermelon,ha_noi,Fruit & plain starch,Dưa hấu,71,rain,-2.15419910463852,5.22672221979176,0.681167104984775,0.909880147534407
+Dưa hấu,Watermelon,ha_noi,Fruit & plain starch,Dưa hấu,71,heat,7.43548554611484,4.65547725378685,0.113589175757002,0.674998536618371
+Dứa,Pineapple,ha_noi,Fruit & plain starch,Dứa,71,rain,1.42300328441374,1.13250145628362,0.212043503294136,0.593938429770205
+Dứa,Pineapple,ha_noi,Fruit & plain starch,Dứa,71,heat,0.687351358715914,0.954258499511597,0.473128331896125,0.814514297416555
+Gà chiên,Fried chicken,ha_noi,Savory solid food,Gà chiên,71,rain,2.10740064549106,0.700084958351638,0.00335196163674669,0.204469659841548
+Gà chiên,Fried chicken,ha_noi,Savory solid food,Gà chiên,71,heat,-0.302809894832412,0.623122724206313,0.628129650797009,0.877463557983608
+Gỏi cuốn,Fresh spring rolls,ha_noi,Savory solid food,Gỏi cuốn,71,rain,-3.12002999594133,3.38663428283884,0.359263999759877,0.719467577286868
+Gỏi cuốn,Fresh spring rolls,ha_noi,Savory solid food,Gỏi cuốn,71,heat,-1.94809582002522,4.16014193600306,0.640671051171436,0.885655380659243
+Hạt hướng dương,Roasted sunflower seeds,ha_noi,Savory solid food,Hạt hướng dương,0,rain,4.57256325599722,4.44596335429157,0.306365525393937,0.691726998518703
+Hạt hướng dương,Roasted sunflower seeds,ha_noi,Savory solid food,Hạt hướng dương,0,heat,-0.792054113866183,1.52539136134611,0.60480930501095,0.851385406284645
+Hột vịt lộn,Balut (fertilized duck egg),ha_noi,Savory solid food,trứng vịt lộn,0,rain,0.609654430396047,1.03190622518798,0.556069573021085,0.824837259166626
+Hột vịt lộn,Balut (fertilized duck egg),ha_noi,Savory solid food,trứng vịt lộn,0,heat,-0.576452390379274,0.617745851912622,0.353130916419814,0.751429740753789
+Kem,Ice cream,ha_noi,Sweet/milky drinks & desserts,Kem,71,rain,-0.720547854071743,1.06825779803736,0.501644280611965,0.784623105572561
+Kem,Ice cream,ha_noi,Sweet/milky drinks & desserts,Kem,71,heat,0.498927610312743,0.58691491501655,0.397437840894697,0.788469904962203
+Khoai lang luộc,Boiled sweet potato,ha_noi,Fruit & plain starch,Khoai lang luộc,0,rain,10.1238040152444,6.21600214261134,0.106730388092767,0.525830964021821
+Khoai lang luộc,Boiled sweet potato,ha_noi,Fruit & plain starch,Khoai lang luộc,0,heat,-0.0498394180399478,3.68673105197935,0.989242702441807,0.989242702441807
+Miến gà,Chicken glass noodle soup,ha_noi,Hot soup-based dishes,Miến gà,71,rain,1.96285011229346,1.38189575479175,0.158798589851819,0.558848883516977
+Miến gà,Chicken glass noodle soup,ha_noi,Hot soup-based dishes,Miến gà,71,heat,0.509175747898314,1.09816335619692,0.643962361282522,0.885655380659243
+Mì ăn liền,Instant noodles,ha_noi,Hot soup-based dishes,Mì ăn liền,0,rain,4.54207216152851,3.68414314208534,0.220698432920076,0.593938429770205
+Mì ăn liền,Instant noodles,ha_noi,Hot soup-based dishes,Mì ăn liền,0,heat,1.32486086145039,3.86084387473642,0.732249481984028,0.895673261392568
+Măng cụt,Mangosteen,ha_noi,Fruit & plain starch,Măng cụt,0,rain,14.0820943080668,4.23523147141643,0.00126196729058614,0.115470007088632
+Măng cụt,Mangosteen,ha_noi,Fruit & plain starch,Măng cụt,0,heat,6.27273857074031,3.71757577742661,0.0948576966386779,0.674998536618371
+Nem nướng,Grilled pork sausage,ha_noi,Savory solid food,Nem nướng,71,rain,-0.788614281320469,1.27552757170615,0.537895754213703,0.819661874936077
+Nem nướng,Grilled pork sausage,ha_noi,Savory solid food,Nem nướng,71,heat,-0.974382337843354,1.33895893644291,0.468595990528233,0.814514297416555
+Nem rán,Fried spring rolls,ha_noi,Savory solid food,Nem rán,71,rain,1.19253386074463,1.12530608541245,0.29197756867898,0.686093247263789
+Nem rán,Fried spring rolls,ha_noi,Savory solid food,Nem rán,71,heat,-0.123209825830726,0.811449424930034,0.879639181283825,0.94598310844617
+Ngô luộc,Boiled corn,ha_noi,Fruit & plain starch,ngô luộc,0,rain,-0.878600653800014,2.69566454757019,0.745201027980376,0.92008463016266
+Ngô luộc,Boiled corn,ha_noi,Fruit & plain starch,ngô luộc,0,heat,4.29432506385433,3.14140127169026,0.174882714376502,0.693324412110513
+Nho,Grapes,ha_noi,Fruit & plain starch,Nho,71,rain,-0.0378382642425808,1.20604908679881,0.975038006452872,0.997077439732331
+Nho,Grapes,ha_noi,Fruit & plain starch,Nho,71,heat,-0.878134718556049,0.797474068851358,0.273645167210109,0.739776648484524
+Nhãn,Longan,ha_noi,Fruit & plain starch,Nhãn,71,rain,-0.00775215338266857,1.63263726345945,0.99622152939593,0.997077439732331
+Nhãn,Longan,ha_noi,Fruit & plain starch,Nhãn,71,heat,1.18672861629872,1.02170959478898,0.248374393932483,0.739776648484524
+Nước cam,Fresh orange juice,ha_noi,Sweet/milky drinks & desserts,Nước cam,71,rain,-4.33566912544288,8.21424101951394,0.598865635870672,0.835931625354699
+Nước cam,Fresh orange juice,ha_noi,Sweet/milky drinks & desserts,Nước cam,71,heat,6.18326134824092,5.2206683277526,0.23924829644341,0.739776648484524
+Nước chanh,Limeade,ha_noi,Light cold drinks,Nước chanh,71,rain,1.42575203477578,1.56854908388901,0.365694663269909,0.719467577286868
+Nước chanh,Limeade,ha_noi,Light cold drinks,Nước chanh,71,heat,1.84932437380164,0.864265255893135,0.0349634941492901,0.492178417640007
+Nước dừa,Fresh coconut water,ha_noi,Sweet/milky drinks & desserts,Nước dừa,71,rain,1.03621569295974,0.986404025921647,0.296182330786007,0.686093247263789
+Nước dừa,Fresh coconut water,ha_noi,Sweet/milky drinks & desserts,Nước dừa,71,heat,0.780623085129177,0.825048772552389,0.346495965699958,0.751429740753789
+Nước mía,Sugarcane juice,ha_noi,Light cold drinks,Nước mía,0,rain,-2.23510890444976,1.9908103071329,0.264418783173882,0.672064407233616
+Nước mía,Sugarcane juice,ha_noi,Light cold drinks,Nước mía,0,heat,2.99556506243869,1.25002545704596,0.0185363529076749,0.376905842456056
+Nước yến,Bird's nest drink,ha_noi,Light cold drinks,Nước yến,0,rain,-0.903873011454175,1.49327556190778,0.546441249957385,0.819661874936077
+Nước yến,Bird's nest drink,ha_noi,Light cold drinks,Nước yến,0,heat,-0.203213237310428,0.836412774684687,0.808567249683854,0.913381522791021
+Phở bò,Beef phở,ha_noi,Hot soup-based dishes,Phở bò,71,rain,1.65576217441539,1.10698185424509,0.138070130962508,0.551809509792028
+Phở bò,Beef phở,ha_noi,Hot soup-based dishes,Phở bò,71,heat,-0.480734133070883,0.752909431302859,0.524699613462336,0.820352639704925
+Phở gà,Chicken phở,ha_noi,Hot soup-based dishes,Phở gà,71,rain,-0.958649703871113,0.985514169863393,0.333178732414915,0.717314212140347
+Phở gà,Chicken phở,ha_noi,Hot soup-based dishes,Phở gà,71,heat,-0.114200156664131,0.650913252072434,0.861106542896533,0.937991055655152
+Rượu nếp,Rice wine,ha_noi,Sweet/milky drinks & desserts,Rượu nếp,71,rain,-2.59702931653157,2.84940170672925,0.364400459210037,0.719467577286868
+Rượu nếp,Rice wine,ha_noi,Sweet/milky drinks & desserts,Rượu nếp,71,heat,-3.17773203301554,1.05859254374029,0.00343699654497356,0.15724259193254
+Sinh tố bơ,Avocado smoothie,ha_noi,Sweet/milky drinks & desserts,Sinh tố bơ,0,rain,-3.08314984830421,3.74776791992063,0.412781729266003,0.755390564556785
+Sinh tố bơ,Avocado smoothie,ha_noi,Sweet/milky drinks & desserts,Sinh tố bơ,0,heat,2.56239076336343,3.69395339204445,0.489598758009951,0.814514297416555
+Sinh tố xoài,Mango smoothie,ha_noi,Sweet/milky drinks & desserts,Sinh tố xoài,0,rain,-1.86298236522871,4.64313659311898,0.689158805513593,0.910639981477713
+Sinh tố xoài,Mango smoothie,ha_noi,Sweet/milky drinks & desserts,Sinh tố xoài,0,heat,4.45214576472582,4.22786043608354,0.295017762226934,0.739776648484524
+Sầu riêng,Durian,ha_noi,Fruit & plain starch,Sầu riêng,71,rain,1.88151554611107,2.35846471634621,0.427013932719767,0.769474288716194
+Sầu riêng,Durian,ha_noi,Fruit & plain starch,Sầu riêng,71,heat,0.106197108688607,1.26155075798525,0.933092486243569,0.97384119925334
+Sữa chua,Yogurt,ha_noi,Sweet/milky drinks & desserts,Sữa chua,71,rain,0.15772205644372,0.886653538018016,0.859196345248127,0.970573649261773
+Sữa chua,Yogurt,ha_noi,Sweet/milky drinks & desserts,Sữa chua,71,heat,1.70842046896654,0.764398098771518,0.0277865266248683,0.462266761122809
+Sữa chua uống,Drinking yogurt,ha_noi,Sweet/milky drinks & desserts,Sữa chua uống,0,rain,-1.54468474513727,0.996765942748613,0.124574757538825,0.530166991386163
+Sữa chua uống,Drinking yogurt,ha_noi,Sweet/milky drinks & desserts,Sữa chua uống,0,heat,1.09116657324105,1.00968304399164,0.282594553557252,0.739776648484524
+Sữa hạt,Nut milk,ha_noi,Sweet/milky drinks & desserts,Sữa hạt,71,rain,-3.46548396051393,3.82820387358836,0.367647048483334,0.719467577286868
+Sữa hạt,Nut milk,ha_noi,Sweet/milky drinks & desserts,Sữa hạt,71,heat,2.62430540280777,2.7900654420729,0.349326297227468,0.751429740753789
+Sữa tươi,Fresh milk,ha_noi,Sweet/milky drinks & desserts,Sữa tươi,71,rain,-1.22148104101498,0.97901944437469,0.215255726158241,0.593938429770205
+Sữa tươi,Fresh milk,ha_noi,Sweet/milky drinks & desserts,Sữa tươi,71,heat,0.43105520944541,0.74420704760527,0.56383021284154,0.835694163432893
+Sữa đậu nành,Soy milk,ha_noi,Sweet/milky drinks & desserts,Sữa đậu nành,71,rain,2.84207230310866,10.7670621460594,0.792388667504835,0.939208910543419
+Sữa đậu nành,Soy milk,ha_noi,Sweet/milky drinks & desserts,Sữa đậu nành,71,heat,-10.4729373144591,5.25400492742143,0.0491246827342737,0.64212978145515
+Thanh long,Dragon fruit,ha_noi,Fruit & plain starch,Thanh long,71,rain,2.07910534405175,1.32619558759158,0.120306468144284,0.525830964021821
+Thanh long,Dragon fruit,ha_noi,Fruit & plain starch,Thanh long,71,heat,1.54059839325452,1.21405925627997,0.207586838651508,0.739776648484524
+Thịt bò xào hành tây,Stir-fried beef with onions,ha_noi,Savory solid food,Thịt bò xào hành tây,0,rain,3.36308096372607,11.7774733264838,0.775849555808661,0.93408203100648
+Thịt bò xào hành tây,Stir-fried beef with onions,ha_noi,Savory solid food,Thịt bò xào hành tây,0,heat,0.922066982423975,8.41674501298161,0.912998618786708,0.960222685275675
+Thịt heo luộc,Boiled pork slices,ha_noi,Savory solid food,thịt lợn luộc,71,rain,-18.4389846084226,15.2459948718764,0.229530188327907,0.608753977739232
+Thịt heo luộc,Boiled pork slices,ha_noi,Savory solid food,thịt lợn luộc,71,heat,-9.22764594616832,10.3191793146491,0.373486563991411,0.77668228648214
+Thịt kho trứng,Braised pork belly with eggs,ha_noi,Savory solid food,Thịt kho trứng,0,rain,2.41129840352808,1.40642990813467,0.0897356445784472,0.525830964021821
+Thịt kho trứng,Braised pork belly with eggs,ha_noi,Savory solid food,Thịt kho trứng,0,heat,-0.324408336047426,0.994351400033897,0.744959551182774,0.895673261392568
+Trà chanh,Lemon iced tea,ha_noi,Light cold drinks,Trà chanh,71,rain,-2.00864534865316,3.09116630631245,0.517405099781544,0.795673388739685
+Trà chanh,Lemon iced tea,ha_noi,Light cold drinks,Trà chanh,71,heat,-2.46474895588997,2.85955608174501,0.390917303822632,0.788469904962203
+Trà mạn,Steeped black tea,ha_noi,Light cold drinks,Trà mạn,0,rain,-45.9483430035904,10.6067713139849,3.69772708334494e-05,0.00676684056252124
+Trà mạn,Steeped black tea,ha_noi,Light cold drinks,Trà mạn,0,heat,-12.8696270155591,7.51674064086862,0.0901702349580132,0.674998536618371
+Trà sữa,Bubble milk tea,ha_noi,Sweet/milky drinks & desserts,Trà sữa,71,rain,0.552900766978051,1.76046686355571,0.754167729641525,0.92008463016266
+Trà sữa,Bubble milk tea,ha_noi,Sweet/milky drinks & desserts,Trà sữa,71,heat,0.993464520123787,0.970261412389601,0.308503592123508,0.739776648484524
+Trà xanh,Hot green tea,ha_noi,Light cold drinks,Trà xanh,71,rain,-1.15841703516706,0.737531165711807,0.119619797666665,0.525830964021821
+Trà xanh,Hot green tea,ha_noi,Light cold drinks,Trà xanh,71,heat,0.41603551945833,0.420445481786923,0.324953364459445,0.751429740753789
+Trà đào,Peach tea,ha_noi,Light cold drinks,Trà đào,71,rain,-6.39858071301004,4.79956152662958,0.185701500367511,0.579154077119564
+Trà đào,Peach tea,ha_noi,Light cold drinks,Trà đào,71,heat,-1.15304680075186,1.45673499755486,0.430628630886442,0.788469904962203
+Trà đá,Iced tea,ha_noi,Light cold drinks,Trà đá,71,rain,1.10828044596359,1.94969094364641,0.571092394585723,0.829443715945931
+Trà đá,Iced tea,ha_noi,Light cold drinks,Trà đá,71,heat,3.69671780234276,1.03616716229989,0.000569041172862444,0.104134534633827
+Trứng chiên,Fried omelet,ha_noi,Savory solid food,Trứng chiên,71,rain,1.07838792010256,1.22410437074214,0.380586004689435,0.733128830085965
+Trứng chiên,Fried omelet,ha_noi,Savory solid food,Trứng chiên,71,heat,0.532968441799218,0.955820135895596,0.578440808589857,0.835694163432893
+Táo,Apple,ha_noi,Fruit & plain starch,Táo,71,rain,1.00597088387672,2.12220592132745,0.636583904207623,0.862924847925889
+Táo,Apple,ha_noi,Fruit & plain starch,Táo,71,heat,0.502656012006697,1.55457772042556,0.747156545320243,0.895673261392568
+Tôm rim,Caramelized shrimp,ha_noi,Savory solid food,Tôm rim,71,rain,-0.428081910885154,2.74236198401429,0.876289178923496,0.975437497258885
+Tôm rim,Caramelized shrimp,ha_noi,Savory solid food,Tôm rim,71,heat,-3.6037204419408,2.23031033842656,0.109490551210472,0.674998536618371
+Vải,Lychee,ha_noi,Fruit & plain starch,Vải,71,rain,-0.971582734920154,2.70666197861062,0.72043021413517,0.915546730463445
+Vải,Lychee,ha_noi,Fruit & plain starch,Vải,71,heat,-0.370008487024467,1.25855779181002,0.769410646195633,0.895673261392568
+Xoài,Mango,ha_noi,Fruit & plain starch,Xoài,71,rain,0.969832690071956,2.5319726673288,0.702559067500283,0.910639981477713
+Xoài,Mango,ha_noi,Fruit & plain starch,Xoài,71,heat,1.31048995449167,1.02914965982569,0.206026158418251,0.739776648484524
+Xôi,Sticky rice,ha_noi,Savory solid food,Xôi,71,rain,1.64245477068166,0.835797212597752,0.0523505454846152,0.444134783278994
+Xôi,Sticky rice,ha_noi,Savory solid food,Xôi,71,heat,-0.0414823740058342,0.571919226561996,0.942332749148411,0.97384119925334
+Đu đủ,Papaya,ha_noi,Fruit & plain starch,Đu đủ,71,rain,4.67036599110096,2.03648804648713,0.0240568350125918,0.38048336775805
+Đu đủ,Papaya,ha_noi,Fruit & plain starch,Đu đủ,71,heat,0.784244977421605,1.42934290478358,0.584529250925739,0.835694163432893
+Ổi,Guava,ha_noi,Fruit & plain starch,Ổi,71,rain,-1.01095585595241,8.08956290199256,0.900813863588807,0.975437497258885
+Ổi,Guava,ha_noi,Fruit & plain starch,Ổi,71,heat,0.917415236941093,5.5146368590159,0.86823092976001,0.940155385479775
+Bia,Beer,ho_chi_minh,Light cold drinks,Bia,71,rain,0.536040146828784,0.758076478553666,0.481250143988253,0.769474288716194
+Bia,Beer,ho_chi_minh,Light cold drinks,Bia,71,heat,1.35950983933005,1.32790016888722,0.308555296283365,0.739776648484524
+Bánh bao,Steamed pork bun,ho_chi_minh,Savory solid food,Bánh bao,71,rain,-0.0829255827861427,0.921292092202391,0.928470711564039,0.982139538822076
+Bánh bao,Steamed pork bun,ho_chi_minh,Savory solid food,Bánh bao,71,heat,-1.975796958392,1.2396979085067,0.114344014399833,0.674998536618371
+Bánh bèo,Steamed rice cakes,ho_chi_minh,Savory solid food,Bánh bèo,71,rain,1.95199986492627,0.880884182277105,0.0291080172055339,0.38048336775805
+Bánh bèo,Steamed rice cakes,ho_chi_minh,Savory solid food,Bánh bèo,71,heat,0.45999805775404,1.66625250811563,0.783102305042682,0.895673261392568
+Bánh bột lọc,Tapioca dumplings,ho_chi_minh,Savory solid food,Bánh bột lọc,71,rain,2.12079445056166,1.18007057707075,0.0755189943367464,0.525830964021821
+Bánh bột lọc,Tapioca dumplings,ho_chi_minh,Savory solid food,Bánh bột lọc,71,heat,-1.76813734970716,1.73680570704868,0.311272141712067,0.739776648484524
+Bánh canh,Thick tapioca/rice noodle soup,ho_chi_minh,Hot soup-based dishes,Bánh canh,71,rain,0.35896315481048,0.959830598901683,0.709257012021246,0.910639981477713
+Bánh canh,Thick tapioca/rice noodle soup,ho_chi_minh,Hot soup-based dishes,Bánh canh,71,heat,-0.921730906211504,1.16634832071389,0.431358869254399,0.788469904962203
+Bánh chưng,Square glutinous rice cake,ho_chi_minh,Savory solid food,Bánh chưng,71,rain,1.30225300450473,2.47107428682513,0.599435989406164,0.835931625354699
+Bánh chưng,Square glutinous rice cake,ho_chi_minh,Savory solid food,Bánh chưng,71,heat,-5.41780898955144,3.86702595642584,0.164498683012344,0.693324412110513
+Bánh cuốn,Steamed rice rolls,ho_chi_minh,Savory solid food,Bánh cuốn,71,rain,0.858840054244221,0.636655163055934,0.180581568359069,0.579154077119564
+Bánh cuốn,Steamed rice rolls,ho_chi_minh,Savory solid food,Bánh cuốn,71,heat,0.293644247345309,1.05875451361232,0.78212135656569,0.895673261392568
+Bánh flan,Caramel flan,ho_chi_minh,Sweet/milky drinks & desserts,Bánh flan,71,rain,0.644038030652522,0.919239907904892,0.485270699885044,0.769474288716194
+Bánh flan,Caramel flan,ho_chi_minh,Sweet/milky drinks & desserts,Bánh flan,71,heat,2.02055041761911,1.52494720690888,0.188384031738354,0.718214121002475
+Bánh giầy,Round sticky rice cake,ho_chi_minh,Savory solid food,Bánh giầy,71,rain,-7.46816381390358,10.105968011751,0.461757098579502,0.769474288716194
+Bánh giầy,Round sticky rice cake,ho_chi_minh,Savory solid food,Bánh giầy,71,heat,-18.1119118924727,13.3481447507287,0.178066925514722,0.693324412110513
+Bánh mì,Vietnamese baguette sandwich,ho_chi_minh,Savory solid food,Bánh mì,71,rain,-0.713874968552054,0.789620963563147,0.368267882349868,0.719467577286868
+Bánh mì,Vietnamese baguette sandwich,ho_chi_minh,Savory solid food,Bánh mì,71,heat,0.10919901263138,1.54246143362628,0.943711077712213,0.97384119925334
+Bánh tráng nướng,Grilled rice paper,ho_chi_minh,Savory solid food,Bánh tráng nướng,71,rain,2.15109659314435,0.944266185157325,0.024988277960809,0.38048336775805
+Bánh tráng nướng,Grilled rice paper,ho_chi_minh,Savory solid food,Bánh tráng nướng,71,heat,-3.51171339303307,1.85074884844537,0.0608371151675621,0.674998536618371
+Bánh tráng trộn,Rice paper salad,ho_chi_minh,Savory solid food,Bánh tráng trộn,71,rain,0.162490665216284,0.790471291791198,0.837577773873212,0.953846784199367
+Bánh tráng trộn,Rice paper salad,ho_chi_minh,Savory solid food,Bánh tráng trộn,71,heat,-1.59964755429998,1.14559922296091,0.165900410428376,0.693324412110513
+Bánh xèo,Crispy savory pancake,ho_chi_minh,Savory solid food,Bánh xèo,71,rain,0.86118245281512,0.839313553982663,0.307498505600045,0.691726998518703
+Bánh xèo,Crispy savory pancake,ho_chi_minh,Savory solid food,Bánh xèo,71,heat,-2.18033128535577,1.2595475701891,0.0867251700580355,0.674998536618371
+Bánh ít,Pyramid sticky rice dumpling,ho_chi_minh,Savory solid food,Bánh ít,71,rain,1.16182191452117,1.28859221411086,0.369562580682872,0.719467577286868
+Bánh ít,Pyramid sticky rice dumpling,ho_chi_minh,Savory solid food,Bánh ít,71,heat,-3.34854999944523,1.91366286746934,0.0834141554477798,0.674998536618371
+Bún bò Huế,Huế spicy beef noodle soup,ho_chi_minh,Hot soup-based dishes,Bún bò Huế,71,rain,1.46100983941655,0.733341559431373,0.0492429365381947,0.444134783278994
+Bún bò Huế,Huế spicy beef noodle soup,ho_chi_minh,Hot soup-based dishes,Bún bò Huế,71,heat,-1.89643570105722,1.7639480818359,0.28507797269467,0.739776648484524
+Bún chả,Grilled pork with rice vermicelli,ho_chi_minh,Savory solid food,Bún chả,71,rain,0.0400373648762924,0.689516375448939,0.953819422393741,0.997077439732331
+Bún chả,Grilled pork with rice vermicelli,ho_chi_minh,Savory solid food,Bún chả,71,heat,-1.12346110419526,1.34649819912678,0.406194855815855,0.788469904962203
+Bún cá,Fish noodle soup,ho_chi_minh,Hot soup-based dishes,Bún cá,71,rain,0.558331348417234,0.776977797935903,0.47417373526833,0.769474288716194
+Bún cá,Fish noodle soup,ho_chi_minh,Hot soup-based dishes,Bún cá,71,heat,-0.58512342676553,1.06022744032005,0.582336981130008,0.835694163432893
+Bún mắm,Fermented fish noodle soup,ho_chi_minh,Hot soup-based dishes,Bún mắm,71,rain,1.98704990234319,1.2386582309135,0.112025771924862,0.525830964021821
+Bún mắm,Fermented fish noodle soup,ho_chi_minh,Hot soup-based dishes,Bún mắm,71,heat,-0.502784759932999,1.61195780562117,0.755800181984511,0.895673261392568
+Bún mọc,Pork ball noodle soup,ho_chi_minh,Hot soup-based dishes,Bún mọc,71,rain,0.0518292777820321,1.12039800263885,0.963201394910678,0.997077439732331
+Bún mọc,Pork ball noodle soup,ho_chi_minh,Hot soup-based dishes,Bún mọc,71,heat,-1.65553668374554,1.9427382121947,0.396287557657236,0.788469904962203
+Bún riêu,Crab noodle soup,ho_chi_minh,Hot soup-based dishes,Bún riêu,71,rain,0.427283402284538,0.699985880386397,0.543058526430405,0.819661874936077
+Bún riêu,Crab noodle soup,ho_chi_minh,Hot soup-based dishes,Bún riêu,71,heat,-1.86184635740215,1.28787570051355,0.151594948252363,0.693324412110513
+Bún thịt nướng,Grilled pork vermicelli bowl,ho_chi_minh,Savory solid food,Bún thịt nướng,71,rain,0.645165020987272,0.865681844777862,0.457969125177405,0.769474288716194
+Bún thịt nướng,Grilled pork vermicelli bowl,ho_chi_minh,Savory solid food,Bún thịt nướng,71,heat,1.00893646573472,1.27332445681319,0.43014365672654,0.788469904962203
+Bún ốc,Snail noodle soup,ho_chi_minh,Hot soup-based dishes,Bún ốc,71,rain,1.12810097025794,1.31190761604913,0.392035471377797,0.733371072451999
+Bún ốc,Snail noodle soup,ho_chi_minh,Hot soup-based dishes,Bún ốc,71,heat,-1.22587926842484,3.0759788057789,0.691141108012015,0.89069593497323
+Bưởi,Pomelo,ho_chi_minh,Fruit & plain starch,Bưởi,71,rain,1.38638389335357,0.822775037536902,0.0953040603673874,0.525830964021821
+Bưởi,Pomelo,ho_chi_minh,Fruit & plain starch,Bưởi,71,heat,-1.17458270068396,1.6799669776906,0.48617216894473,0.814514297416555
+Cam,Orange,ho_chi_minh,Fruit & plain starch,Cam,71,rain,1.39208080857047,1.04664231366003,0.186721806284449,0.579154077119564
+Cam,Orange,ho_chi_minh,Fruit & plain starch,Cam,71,heat,2.67946463345709,1.38497380670706,0.0560377447575156,0.674998536618371
+Canh bí đỏ,Pumpkin soup,ho_chi_minh,Hot soup-based dishes,Canh bí đỏ,0,rain,-0.040367031127352,2.34735014557792,0.986316022711335,0.997077439732331
+Canh bí đỏ,Pumpkin soup,ho_chi_minh,Hot soup-based dishes,Canh bí đỏ,0,heat,4.31412117210307,6.46415585513423,0.506157373374521,0.814832332242535
+Canh chua,Vietnamese sour soup,ho_chi_minh,Hot soup-based dishes,Canh chua,71,rain,0.858812465830963,0.625927273308893,0.173308985472787,0.579154077119564
+Canh chua,Vietnamese sour soup,ho_chi_minh,Hot soup-based dishes,Canh chua,71,heat,0.348616409087244,0.923587099743781,0.706683304830251,0.895673261392568
+Canh mồng tơi,Malabar spinach soup,ho_chi_minh,Hot soup-based dishes,Canh mồng tơi,71,rain,11.7765261454181,4.95616325472607,0.0195233403421057,0.38048336775805
+Canh mồng tơi,Malabar spinach soup,ho_chi_minh,Hot soup-based dishes,Canh mồng tơi,71,heat,8.92646301977616,8.33414622812265,0.286879836100004,0.739776648484524
+Canh rau muống,Water spinach soup,ho_chi_minh,Hot soup-based dishes,Canh rau muống,71,rain,7.76526562703628,3.85996498879158,0.0471095547215831,0.444134783278994
+Canh rau muống,Water spinach soup,ho_chi_minh,Hot soup-based dishes,Canh rau muống,71,heat,-3.59633334239594,7.97062032053476,0.652885556109747,0.885655380659243
+Chuối,Banana,ho_chi_minh,Fruit & plain starch,Chuối,71,rain,0.953264141029339,0.653388254974385,0.147911032605637,0.551809509792028
+Chuối,Banana,ho_chi_minh,Fruit & plain starch,Chuối,71,heat,-3.1663832825302,1.30988115077325,0.0175650630480716,0.376905842456056
+Cháo gà,Chicken porridge,ho_chi_minh,Hot soup-based dishes,Cháo gà,71,rain,1.30527702188205,0.831883492533871,0.119993676489296,0.525830964021821
+Cháo gà,Chicken porridge,ho_chi_minh,Hot soup-based dishes,Cháo gà,71,heat,-0.951434587988703,1.51095847267783,0.530425371072444,0.820352639704925
+Cháo thịt heo,Pork porridge,ho_chi_minh,Hot soup-based dishes,Cháo thịt heo,0,rain,-5.10535074499117,9.64642705057052,0.597881175780132,0.835931625354699
+Cháo thịt heo,Pork porridge,ho_chi_minh,Hot soup-based dishes,Cháo thịt heo,0,heat,-14.8099364243281,14.9871243964111,0.325602636591737,0.751429740753789
+Chè bưởi,Pomelo sweet soup,ho_chi_minh,Sweet/milky drinks & desserts,Chè bưởi,71,rain,2.07175581224573,1.57624750961914,0.191923418164121,0.584595021339042
+Chè bưởi,Pomelo sweet soup,ho_chi_minh,Sweet/milky drinks & desserts,Chè bưởi,71,heat,-2.25607647665645,2.94941815916371,0.446233817949772,0.793371768094948
+Chè Thái,Thai-style dessert soup,ho_chi_minh,Sweet/milky drinks & desserts,Chè Thái,0,rain,1.61485429778503,1.21027910381987,0.185334650647675,0.579154077119564
+Chè Thái,Thai-style dessert soup,ho_chi_minh,Sweet/milky drinks & desserts,Chè Thái,0,heat,-0.796203025394995,1.9404165722254,0.682500699762617,0.89069593497323
+Chè đậu đen,Black bean sweet soup,ho_chi_minh,Sweet/milky drinks & desserts,Chè đậu đen,0,rain,-0.826805433093822,1.18686640875401,0.48775419394032,0.769474288716194
+Chè đậu đen,Black bean sweet soup,ho_chi_minh,Sweet/milky drinks & desserts,Chè đậu đen,0,heat,5.11389656011849,2.26553320459494,0.0263071297077177,0.462266761122809
+Chôm chôm,Rambutan,ho_chi_minh,Fruit & plain starch,Chôm chôm,0,rain,3.07460281957286,1.47132610137878,0.0393471200581805,0.423560174743943
+Chôm chôm,Rambutan,ho_chi_minh,Fruit & plain starch,Chôm chôm,0,heat,1.01142390148181,2.37570881863716,0.671273683638606,0.89069593497323
+Chả lụa,Vietnamese pork sausage,ho_chi_minh,Savory solid food,Chả lụa,0,rain,2.29514053298075,1.08354400749496,0.0367979892727789,0.420877002307409
+Chả lụa,Vietnamese pork sausage,ho_chi_minh,Savory solid food,Chả lụa,0,heat,-1.35903901085586,2.04328980729638,0.507600469265841,0.814832332242535
+Cà phê sữa đá,Iced coffee with condensed milk,ho_chi_minh,Sweet/milky drinks & desserts,Cà phê sữa đá,0,rain,-16.8370756590604,10.0184544246737,0.0961597156339283,0.525830964021821
+Cà phê sữa đá,Iced coffee with condensed milk,ho_chi_minh,Sweet/milky drinks & desserts,Cà phê sữa đá,0,heat,-14.7405028094327,12.8179148642745,0.2530643996715,0.739776648484524
+Cà phê đen,Black coffee,ho_chi_minh,Light cold drinks,Cà phê đen,0,rain,-0.149057310510101,0.989589481337613,0.880593978937605,0.975437497258885
+Cà phê đen,Black coffee,ho_chi_minh,Light cold drinks,Cà phê đen,0,heat,-0.980989481723854,2.35495706880479,0.677947279530777,0.89069593497323
+Cá kho tộ,Braised fish in clay pot,ho_chi_minh,Savory solid food,Cá kho tộ,71,rain,1.81967085903995,1.08241249323101,0.0960585374510487,0.525830964021821
+Cá kho tộ,Braised fish in clay pot,ho_chi_minh,Savory solid food,Cá kho tộ,71,heat,-1.82671208471152,2.00831959003964,0.365374389686512,0.768546130030249
+Cơm trắng,Steamed white rice,ho_chi_minh,Fruit & plain starch,Cơm trắng,0,rain,-1.26548113622071,3.65245753372579,0.729760979131727,0.92008463016266
+Cơm trắng,Steamed white rice,ho_chi_minh,Fruit & plain starch,Cơm trắng,0,heat,5.67400098035717,6.08006297158488,0.353100326974548,0.751429740753789
+Cơm tấm,Broken rice with grilled pork chop,ho_chi_minh,Savory solid food,Cơm tấm,71,rain,1.6670751782942,0.725559792297103,0.0238005072050243,0.38048336775805
+Cơm tấm,Broken rice with grilled pork chop,ho_chi_minh,Savory solid food,Cơm tấm,71,heat,-0.609952634088589,1.07797100657374,0.572854916324685,0.835694163432893
+Dưa hấu,Watermelon,ho_chi_minh,Fruit & plain starch,Dưa hấu,71,rain,-8.72390423850667,8.14605679927357,0.286940324198834,0.686093247263789
+Dưa hấu,Watermelon,ho_chi_minh,Fruit & plain starch,Dưa hấu,71,heat,15.2871470190491,8.97623084013988,0.0918594091485795,0.674998536618371
+Dứa,Pineapple,ho_chi_minh,Fruit & plain starch,Dứa,71,rain,-0.383397236248986,0.523310785895316,0.465602370846503,0.769474288716194
+Dứa,Pineapple,ho_chi_minh,Fruit & plain starch,Dứa,71,heat,1.37808508118772,1.09393413397017,0.210877833442191,0.739776648484524
+Gà chiên,Fried chicken,ho_chi_minh,Savory solid food,Gà chiên,71,rain,0.894871172393268,0.639304580527393,0.164877725221119,0.56929478708424
+Gà chiên,Fried chicken,ho_chi_minh,Savory solid food,Gà chiên,71,heat,-1.22319414569789,0.816301584387061,0.137364964219699,0.693324412110513
+Gà kho sả ớt,Braised chicken with lemongrass and chili,ho_chi_minh,Savory solid food,Gà kho sả ớt,0,rain,1.78823693997563,1.65152772771697,0.281676942477655,0.686093247263789
+Gà kho sả ớt,Braised chicken with lemongrass and chili,ho_chi_minh,Savory solid food,Gà kho sả ớt,0,heat,4.09817766858366,2.50533035102087,0.105229173167733,0.674998536618371
+Gỏi cuốn,Fresh spring rolls,ho_chi_minh,Savory solid food,Gỏi cuốn,71,rain,-0.358410005903601,0.957644350150379,0.709052237918125,0.910639981477713
+Gỏi cuốn,Fresh spring rolls,ho_chi_minh,Savory solid food,Gỏi cuốn,71,heat,0.320266908871393,1.68777545819346,0.849908851368473,0.937991055655152
+Gỏi khô bò,Green papaya salad with dried beef,ho_chi_minh,Savory solid food,Gỏi khô bò,0,rain,-9.43923824881807,6.15219244654856,0.128317723518893,0.533685077362669
+Gỏi khô bò,Green papaya salad with dried beef,ho_chi_minh,Savory solid food,Gỏi khô bò,0,heat,-6.62975101673858,7.88379848186532,0.402519230875108,0.788469904962203
+Hạt hướng dương,Roasted sunflower seeds,ho_chi_minh,Savory solid food,Hạt hướng dương,0,rain,11.072623552898,5.75713718533004,0.0574704480548098,0.457264869305661
+Hạt hướng dương,Roasted sunflower seeds,ho_chi_minh,Savory solid food,Hạt hướng dương,0,heat,-1.01593763796476,6.94140957455015,0.883951429203798,0.94598310844617
+Hột vịt lộn,Balut (fertilized duck egg),ho_chi_minh,Savory solid food,Hột vịt lộn,0,rain,-0.26630860526026,1.05215235843006,0.800737159663482,0.939208910543419
+Hột vịt lộn,Balut (fertilized duck egg),ho_chi_minh,Savory solid food,Hột vịt lộn,0,heat,-0.0340440167995585,1.56014794926322,0.982636981600395,0.988036085894903
+Kem,Ice cream,ho_chi_minh,Sweet/milky drinks & desserts,Kem,71,rain,0.759955424985008,0.48255295508657,0.118647581097397,0.525830964021821
+Kem,Ice cream,ho_chi_minh,Sweet/milky drinks & desserts,Kem,71,heat,1.2834000757286,0.937892993348096,0.1744529265397,0.693324412110513
+Khoai lang luộc,Boiled sweet potato,ho_chi_minh,Fruit & plain starch,Khoai lang luộc,0,rain,1.57595694741048,2.6992676996774,0.560722271886351,0.824837259166626
+Khoai lang luộc,Boiled sweet potato,ho_chi_minh,Fruit & plain starch,Khoai lang luộc,0,heat,-1.1272873077412,5.36864546415225,0.834140762003351,0.930779021015935
+Miến gà,Chicken glass noodle soup,ho_chi_minh,Hot soup-based dishes,Miến gà,71,rain,2.91666081396382,1.11711830326246,0.0105111273008492,0.38048336775805
+Miến gà,Chicken glass noodle soup,ho_chi_minh,Hot soup-based dishes,Miến gà,71,heat,3.4796007352384,2.55800245650257,0.176994403487475,0.693324412110513
+Mì ăn liền,Instant noodles,ho_chi_minh,Hot soup-based dishes,Mì ăn liền,0,rain,-1.84721096508149,2.60150364406358,0.479427769994435,0.769474288716194
+Mì ăn liền,Instant noodles,ho_chi_minh,Hot soup-based dishes,Mì ăn liền,0,heat,4.13814867292779,6.73705693993102,0.540542636872392,0.824327521230397
+Măng cụt,Mangosteen,ho_chi_minh,Fruit & plain starch,Măng cụt,0,rain,2.67884376458847,3.63321020078999,0.462763390614049,0.769474288716194
+Măng cụt,Mangosteen,ho_chi_minh,Fruit & plain starch,Măng cụt,0,heat,-4.18061575691452,4.10009929528892,0.310517443640851,0.739776648484524
+Nem nướng,Grilled pork sausage,ho_chi_minh,Savory solid food,Nem nướng,71,rain,1.19843125072822,0.898484623606825,0.185480404009788,0.579154077119564
+Nem nướng,Grilled pork sausage,ho_chi_minh,Savory solid food,Nem nướng,71,heat,0.54558429823433,1.53084196011817,0.722343537885642,0.895673261392568
+Nem rán,Fried spring rolls,ho_chi_minh,Savory solid food,Nem rán,71,rain,0.219859056215523,1.64241574785457,0.893796919232645,0.975437497258885
+Nem rán,Fried spring rolls,ho_chi_minh,Savory solid food,Nem rán,71,heat,-0.113640135229033,2.09760095999055,0.956909726483427,0.97384119925334
+Ngô luộc,Boiled corn,ho_chi_minh,Fruit & plain starch,bắp luộc,0,rain,2.15635630303598,1.21583920878362,0.0793755327527465,0.525830964021821
+Ngô luộc,Boiled corn,ho_chi_minh,Fruit & plain starch,bắp luộc,0,heat,-1.36444042894937,2.13144894541818,0.523634406878921,0.820352639704925
+Nho,Grapes,ho_chi_minh,Fruit & plain starch,Nho,71,rain,1.20720406192168,1.06472595906558,0.259754801497975,0.669508854565204
+Nho,Grapes,ho_chi_minh,Fruit & plain starch,Nho,71,heat,-0.568814511191036,1.86202414693156,0.760674668534854,0.895673261392568
+Nhãn,Longan,ho_chi_minh,Fruit & plain starch,Nhãn,71,rain,0.22063036117258,1.31884671766592,0.86750094303784,0.973942776539415
+Nhãn,Longan,ho_chi_minh,Fruit & plain starch,Nhãn,71,heat,0.910766170861867,2.56762295957622,0.723600072500942,0.895673261392568
+Nước cam,Fresh orange juice,ho_chi_minh,Sweet/milky drinks & desserts,Nước cam,71,rain,-2.98977975048812,3.07354453525042,0.333175834604038,0.717314212140347
+Nước cam,Fresh orange juice,ho_chi_minh,Sweet/milky drinks & desserts,Nước cam,71,heat,1.0402454041307,4.27837678652452,0.808426578580966,0.913381522791021
+Nước chanh,Limeade,ho_chi_minh,Light cold drinks,Nước chanh,71,rain,-0.173783018437879,1.34580512248819,0.897531149344719,0.975437497258885
+Nước chanh,Limeade,ho_chi_minh,Light cold drinks,Nước chanh,71,heat,6.13774186511873,1.83802693217513,0.00120526100363427,0.110281381832535
+Nước dừa,Fresh coconut water,ho_chi_minh,Sweet/milky drinks & desserts,Nước dừa,71,rain,-0.224631296620594,0.44151512027342,0.612102938784315,0.835931625354699
+Nước dừa,Fresh coconut water,ho_chi_minh,Sweet/milky drinks & desserts,Nước dừa,71,heat,1.33858660656338,0.966375017799938,0.169281157951843,0.693324412110513
+Nước mía,Sugarcane juice,ho_chi_minh,Light cold drinks,Nước mía,0,rain,-1.70789445127396,1.33873347658466,0.205186089032169,0.593938429770205
+Nước mía,Sugarcane juice,ho_chi_minh,Light cold drinks,Nước mía,0,heat,6.57557083517766,2.06767365116222,0.00199397452753031,0.121632446179349
+Nước yến,Bird's nest drink,ho_chi_minh,Light cold drinks,Nước yến,0,rain,0.436387526271313,0.853227138025161,0.610231641442892,0.835931625354699
+Nước yến,Bird's nest drink,ho_chi_minh,Light cold drinks,Nước yến,0,heat,0.0676353753787038,1.46194982741034,0.963198126037456,0.97384119925334
+Phở bò,Beef phở,ho_chi_minh,Hot soup-based dishes,Phở bò,71,rain,0.0416487197216417,1.01686248752777,0.967416197035618,0.997077439732331
+Phở bò,Beef phở,ho_chi_minh,Hot soup-based dishes,Phở bò,71,heat,-1.41373264711914,2.01510455644526,0.484682033070596,0.814514297416555
+Phở gà,Chicken phở,ho_chi_minh,Hot soup-based dishes,Phở gà,71,rain,1.9835770933492,1.01392266530467,0.0533932526346332,0.444134783278994
+Phở gà,Chicken phở,ho_chi_minh,Hot soup-based dishes,Phở gà,71,heat,1.25862463366032,1.88877424524185,0.50680611752372,0.814832332242535
+Rau muống xào tỏi,Stir-fried water spinach with garlic,ho_chi_minh,Savory solid food,Rau muống xào tỏi,0,rain,-7.85533320715721,5.48267138280137,0.155244821397961,0.557054947369154
+Rau muống xào tỏi,Stir-fried water spinach with garlic,ho_chi_minh,Savory solid food,Rau muống xào tỏi,0,heat,-5.29284851731848,12.0681025698208,0.661971045508213,0.89069593497323
+Rượu nếp,Rice wine,ho_chi_minh,Sweet/milky drinks & desserts,Rượu nếp,71,rain,-0.149016166250223,1.49260768778521,0.920687043237401,0.982139538822076
+Rượu nếp,Rice wine,ho_chi_minh,Sweet/milky drinks & desserts,Rượu nếp,71,heat,0.768309739337902,2.24356893387013,0.732776956651339,0.895673261392568
+Sinh tố bơ,Avocado smoothie,ho_chi_minh,Sweet/milky drinks & desserts,Sinh tố bơ,0,rain,-9.80942508836237,4.16976863111433,0.0207327028774257,0.38048336775805
+Sinh tố bơ,Avocado smoothie,ho_chi_minh,Sweet/milky drinks & desserts,Sinh tố bơ,0,heat,-1.3859128165307,7.5627171478403,0.85499190305774,0.937991055655152
+Sinh tố xoài,Mango smoothie,ho_chi_minh,Sweet/milky drinks & desserts,Sinh tố xoài,0,rain,-8.50088985771006,7.843164661513,0.28119924330856,0.686093247263789
+Sinh tố xoài,Mango smoothie,ho_chi_minh,Sweet/milky drinks & desserts,Sinh tố xoài,0,heat,25.236039201874,15.3385896512429,0.103255283410736,0.674998536618371
+Sầu riêng,Durian,ho_chi_minh,Fruit & plain starch,Sầu riêng,71,rain,2.31785578194756,1.56839030358746,0.14278909815855,0.551809509792028
+Sầu riêng,Durian,ho_chi_minh,Fruit & plain starch,Sầu riêng,71,heat,-2.07026430548235,2.50046790163307,0.409795522689604,0.788469904962203
+Sữa chua,Yogurt,ho_chi_minh,Sweet/milky drinks & desserts,Sữa chua,71,rain,0.417360290072726,0.58754474018084,0.479248003813609,0.769474288716194
+Sữa chua,Yogurt,ho_chi_minh,Sweet/milky drinks & desserts,Sữa chua,71,heat,0.964224759699797,1.02247707272389,0.348083903169586,0.751429740753789
+Sữa chua uống,Drinking yogurt,ho_chi_minh,Sweet/milky drinks & desserts,Sữa chua uống,0,rain,1.39850526228879,1.07887739330502,0.198059515426342,0.584595021339042
+Sữa chua uống,Drinking yogurt,ho_chi_minh,Sweet/milky drinks & desserts,Sữa chua uống,0,heat,2.91841743825384,1.86516539589501,0.121014593287301,0.692052205361752
+Sữa hạt,Nut milk,ho_chi_minh,Sweet/milky drinks & desserts,Sữa hạt,71,rain,-2.81851662400548,3.22899309895762,0.384953959434565,0.733371072451999
+Sữa hạt,Nut milk,ho_chi_minh,Sweet/milky drinks & desserts,Sữa hạt,71,heat,-5.97788115405421,8.43733509710769,0.480385997654169,0.814514297416555
+Sữa tươi,Fresh milk,ho_chi_minh,Sweet/milky drinks & desserts,Sữa tươi,71,rain,-1.48843357888704,1.45805934428908,0.309954174199637,0.691726998518703
+Sữa tươi,Fresh milk,ho_chi_minh,Sweet/milky drinks & desserts,Sữa tươi,71,heat,-2.4701306845284,2.29143221711796,0.28379880559198,0.739776648484524
+Sữa đậu nành,Soy milk,ho_chi_minh,Sweet/milky drinks & desserts,Sữa đậu nành,71,rain,-2.35408109306149,2.80639888108771,0.403694916057258,0.746223935742204
+Sữa đậu nành,Soy milk,ho_chi_minh,Sweet/milky drinks & desserts,Sữa đậu nành,71,heat,8.63259779140175,7.4581188999805,0.250010424730228,0.739776648484524
+Thanh long,Dragon fruit,ho_chi_minh,Fruit & plain starch,Thanh long,71,rain,-0.381156809609493,1.02572784593665,0.711029641962295,0.910639981477713
+Thanh long,Dragon fruit,ho_chi_minh,Fruit & plain starch,Thanh long,71,heat,5.74921477500956,3.44588307233096,0.0985581961152455,0.674998536618371
+Thịt heo luộc,Boiled pork slices,ho_chi_minh,Savory solid food,Thịt heo luộc,71,rain,-2.88897226378897,10.6816074268062,0.787397554519496,0.939208910543419
+Thịt heo luộc,Boiled pork slices,ho_chi_minh,Savory solid food,Thịt heo luộc,71,heat,-14.6442347098342,19.9122626410299,0.463903837231638,0.814514297416555
+Thịt kho trứng,Braised pork belly with eggs,ho_chi_minh,Savory solid food,Thịt kho trứng,0,rain,0.258328759781776,1.18982448978423,0.828589263178546,0.953846784199367
+Thịt kho trứng,Braised pork belly with eggs,ho_chi_minh,Savory solid food,Thịt kho trứng,0,heat,-1.05806406750631,1.69276998164822,0.533453355873694,0.820352639704925
+Trà chanh,Lemon iced tea,ho_chi_minh,Light cold drinks,Trà chanh,71,rain,-2.48477640736358,1.58315351240761,0.119889208483176,0.525830964021821
+Trà chanh,Lemon iced tea,ho_chi_minh,Light cold drinks,Trà chanh,71,heat,4.13535419164038,4.66753754211618,0.37788819863831,0.777006071357424
+Trà sữa,Bubble milk tea,ho_chi_minh,Sweet/milky drinks & desserts,Trà sữa,71,rain,0.485903923320371,0.940357101421931,0.606563301725192,0.835931625354699
+Trà sữa,Bubble milk tea,ho_chi_minh,Sweet/milky drinks & desserts,Trà sữa,71,heat,-2.20618261141352,1.58567058250635,0.167411156011247,0.693324412110513
+Trà xanh,Hot green tea,ho_chi_minh,Light cold drinks,Trà xanh,71,rain,0.805305111074855,0.555906753565486,0.150767625626237,0.551809509792028
+Trà xanh,Hot green tea,ho_chi_minh,Light cold drinks,Trà xanh,71,heat,-0.157490646183295,1.2380248619828,0.899044963316747,0.956426769620429
+Trà đào,Peach tea,ho_chi_minh,Light cold drinks,Trà đào,71,rain,-2.1998919695092,3.0586274994256,0.473776411865941,0.769474288716194
+Trà đào,Peach tea,ho_chi_minh,Light cold drinks,Trà đào,71,heat,1.23772633173068,3.51920160040846,0.725845516301179,0.895673261392568
+Trà đá,Iced tea,ho_chi_minh,Light cold drinks,Trà đá,71,rain,-1.9591364550345,3.72957577195515,0.600613350020993,0.835931625354699
+Trà đá,Iced tea,ho_chi_minh,Light cold drinks,Trà đá,71,heat,3.64669716119277,8.79486798749739,0.679350785819876,0.89069593497323
+Trứng chiên,Fried omelet,ho_chi_minh,Savory solid food,Trứng chiên,71,rain,0.407657820180137,0.575608216847088,0.480560556720669,0.769474288716194
+Trứng chiên,Fried omelet,ho_chi_minh,Savory solid food,Trứng chiên,71,heat,-1.36723868467965,1.12193026780026,0.226027221050653,0.739776648484524
+Táo,Apple,ho_chi_minh,Fruit & plain starch,Táo,71,rain,2.21694341364327,1.20939288148364,0.0699521970205307,0.512050082190284
+Táo,Apple,ho_chi_minh,Fruit & plain starch,Táo,71,heat,-3.20055702140366,3.92190131224266,0.416521698977271,0.788469904962203
+Tôm rim,Caramelized shrimp,ho_chi_minh,Savory solid food,Tôm rim,71,rain,1.88708768929776,0.99967518036761,0.0621509455515934,0.4739009598309
+Tôm rim,Caramelized shrimp,ho_chi_minh,Savory solid food,Tôm rim,71,heat,0.397030904380766,1.37885764066644,0.774025107650488,0.895673261392568
+Vải,Lychee,ho_chi_minh,Fruit & plain starch,Vải,71,rain,1.53297471327199,1.66790254973472,0.360394044467363,0.719467577286868
+Vải,Lychee,ho_chi_minh,Fruit & plain starch,Vải,71,heat,-0.681245415815373,2.28724142015386,0.766478107298634,0.895673261392568
+Xoài,Mango,ho_chi_minh,Fruit & plain starch,Xoài,71,rain,-2.70417316614865,1.61607977514846,0.0975947350053236,0.525830964021821
+Xoài,Mango,ho_chi_minh,Fruit & plain starch,Xoài,71,heat,-1.49897138196425,2.61452623768716,0.567794229784913,0.835694163432893
+Xôi,Sticky rice,ho_chi_minh,Savory solid food,Xôi,71,rain,0.250927492868801,0.676650830848946,0.711592990990781,0.910639981477713
+Xôi,Sticky rice,ho_chi_minh,Savory solid food,Xôi,71,heat,-2.50455120765465,0.982472238638033,0.0124147687893761,0.32455752692226
+Đu đủ,Papaya,ho_chi_minh,Fruit & plain starch,Đu đủ,71,rain,1.09587969695424,1.18067157638757,0.355689739945801,0.719467577286868
+Đu đủ,Papaya,ho_chi_minh,Fruit & plain starch,Đu đủ,71,heat,2.90410872076839,1.89036752422292,0.127832259718917,0.693324412110513
+Đậu lạc luộc,Boiled peanuts,ho_chi_minh,Savory solid food,đậu phộng luộc,0,rain,5.60327338523506,7.67359596207282,0.467082796133101,0.769474288716194
+Đậu lạc luộc,Boiled peanuts,ho_chi_minh,Savory solid food,đậu phộng luộc,0,heat,11.7836213205843,11.2973286327644,0.299602590591662,0.739776648484524
+Ổi,Guava,ho_chi_minh,Fruit & plain starch,Ổi,71,rain,-0.0208212064215478,5.66926127011166,0.997077439732331,0.997077439732331
+Ổi,Guava,ho_chi_minh,Fruit & plain starch,Ổi,71,heat,6.58912391611604,8.40734498430477,0.435166450279686,0.788469904962203

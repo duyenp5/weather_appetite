@@ -1,0 +1,101 @@
+dish,dish_en,is_drink,is_liquid,temp_c,cluster_A,sil_A,cluster_B,sil_B,cluster_C,sil_C
+trà xanh,Hot green tea,TRUE,TRUE,40,1,0.41,1,0.32,3,0.34
+bia,Beer,TRUE,TRUE,4,1,0.34,1,0.17,3,0.17
+nước chanh,Limeade,TRUE,TRUE,4,1,0.26,1,0.25,3,-0.09
+trà đá,Iced tea,TRUE,TRUE,4,1,0.47,1,0.38,3,0.4
+cà phê đen,Black coffee,TRUE,TRUE,5,1,0.37,1,0.25,3,0.25
+nước mía,Sugarcane juice,TRUE,TRUE,5,1,0.38,1,0.38,3,0.3
+nước ngọt có ga,Carbonated soft drink,TRUE,TRUE,4,1,0.43,1,0.36,3,0.35
+trà chanh,Lemon iced tea,TRUE,TRUE,4,1,0.36,1,0.33,3,0.08
+trà đào,Peach tea,TRUE,TRUE,4,1,0.3,1,0.32,3,0.17
+nước yến,Bird's nest drink,TRUE,TRUE,10,1,0.37,1,0.27,3,0.21
+trà mạn,Steeped black tea,TRUE,TRUE,70,1,0.35,1,0.14,3,0.38
+nước ép dưa hấu,Watermelon juice,TRUE,TRUE,4,3,0.04,1,-0.02,4,0.41
+phở gà,Chicken phở,FALSE,TRUE,75,4,0.56,2,0.64,5,0.46
+canh chua,Vietnamese sour soup,FALSE,TRUE,70,4,0.44,2,0.57,5,0.32
+bún riêu,Crab noodle soup,FALSE,TRUE,75,4,0.51,2,0.62,5,0.44
+cháo gà,Chicken porridge,FALSE,TRUE,70,4,0.52,2,0.62,5,0.44
+bánh canh,Thick tapioca/rice noodle soup,FALSE,TRUE,75,4,0.55,2,0.59,5,0.47
+canh bí đỏ,Pumpkin soup,FALSE,TRUE,70,4,0.37,2,0.58,5,0.35
+miến gà,Chicken glass noodle soup,FALSE,TRUE,75,4,0.56,2,0.64,5,0.49
+bún cá,Fish noodle soup,FALSE,TRUE,75,4,0.48,2,0.63,5,0.45
+bún mắm,Fermented fish noodle soup,FALSE,TRUE,75,4,0.45,2,0.62,5,0.51
+bún ốc,Snail noodle soup,FALSE,TRUE,75,4,0.36,2,0.59,5,0.41
+phở bò,Beef phở,FALSE,TRUE,75,4,0.55,2,0.64,5,0.46
+mì ăn liền,Instant noodles,FALSE,TRUE,75,4,0.4,2,0.39,5,0.28
+canh rau muống,Water spinach soup,FALSE,TRUE,70,4,0.32,2,0.52,5,0.24
+bún bò huế,Huế spicy beef noodle soup,FALSE,TRUE,75,4,0.45,2,0.61,5,0.44
+cháo thịt heo,Pork porridge,FALSE,TRUE,70,4,0.48,2,0.6,5,0.43
+canh khổ qua nhồi thịt,Stuffed bitter melon soup,FALSE,TRUE,70,4,0.43,2,0.52,5,0.28
+bún mọc,Pork ball noodle soup,FALSE,TRUE,75,4,0.54,2,0.61,5,0.48
+canh mồng tơi,Malabar spinach soup,FALSE,TRUE,65,4,0.32,2,0.49,5,0.24
+nước dừa,Fresh coconut water,TRUE,TRUE,10,2,0.06,3,0.3,2,0.1
+sữa đậu nành,Soy milk,TRUE,TRUE,10,2,0.21,3,0.35,2,0.11
+sữa chua,Yogurt,FALSE,FALSE,8,2,0.27,3,0.11,2,0.27
+sữa chua uống,Drinking yogurt,TRUE,TRUE,8,2,0.31,3,0.44,2,0.37
+rượu nếp,Rice wine,FALSE,FALSE,20,2,0.13,3,0.04,2,0.19
+sinh tố xoài,Mango smoothie,TRUE,TRUE,4,2,0.14,3,0.33,2,0.02
+kem,Ice cream,FALSE,FALSE,-5,2,0.24,3,0.08,2,0.15
+chè bưởi,Pomelo sweet soup,FALSE,FALSE,8,2,0.18,3,0.22,2,0.25
+chè thái,Thai-style dessert soup,FALSE,FALSE,5,2,0.25,3,0.3,2,0.28
+cà phê sữa đá,Iced coffee with condensed milk,TRUE,TRUE,4,2,0.37,3,0.47,2,0.37
+sữa tươi,Fresh milk,TRUE,TRUE,8,2,0.21,3,0.32,2,0.03
+trà sữa,Bubble milk tea,FALSE,TRUE,4,2,0.29,3,0.38,2,0.24
+sinh tố bơ,Avocado smoothie,TRUE,TRUE,4,2,0.25,3,0.38,2,0.14
+chè đậu đen,Black bean sweet soup,FALSE,TRUE,10,2,0.15,3,0.33,2,0.28
+bánh flan,Caramel flan,FALSE,FALSE,8,2,0.28,3,0.15,2,0.28
+sữa hạt,Nut milk,TRUE,TRUE,8,2,0.21,3,0.32,2,0.1
+nước cam,Fresh orange juice,TRUE,TRUE,5,3,0.1,3,0.05,4,0.54
+gà chiên,Fried chicken,FALSE,FALSE,60,5,0.23,4,0.3,1,0.29
+nem rán,Fried spring rolls,FALSE,FALSE,55,5,0.18,4,0.38,1,-0.1
+chả lụa,Vietnamese pork sausage,FALSE,FALSE,25,5,0.19,4,0.38,1,0.33
+thịt bò xào hành tây,Stir-fried beef with onions,FALSE,FALSE,55,5,0.23,4,0.21,1,0.21
+hạt hướng dương,Roasted sunflower seeds,FALSE,FALSE,28,5,0.24,4,0.32,1,0.28
+nem nướng,Grilled pork sausage,FALSE,FALSE,50,5,0.27,4,0.39,1,0.24
+đậu lạc luộc,Boiled peanuts,FALSE,FALSE,35,5,0.27,4,0.42,1,0.27
+rau muống xào tỏi,Stir-fried water spinach with garlic,FALSE,FALSE,55,5,-0.02,4,0.17,1,0.03
+thịt kho trứng,Braised pork belly with eggs,FALSE,FALSE,55,5,0.21,4,0.3,1,0.33
+trứng chiên,Fried omelet,FALSE,FALSE,50,5,0.15,4,0.36,1,0.31
+cá kho tộ,Braised fish in clay pot,FALSE,FALSE,65,5,0.16,4,0.13,1,0.27
+thịt heo luộc,Boiled pork slices,FALSE,FALSE,40,5,0.14,4,0.32,1,0.29
+đậu hũ sốt cà chua,Tofu in tomato sauce,FALSE,FALSE,65,5,0.1,4,0.12,1,0.16
+hột vịt lộn,Balut (fertilized duck egg),FALSE,FALSE,70,5,0.16,4,0.19,1,0.34
+tôm rim,Caramelized shrimp,FALSE,FALSE,60,5,0.19,4,0.09,1,0.13
+gà kho sả ớt,Braised chicken with lemongrass and chili,FALSE,FALSE,55,5,0.2,4,0.19,1,0.23
+bánh mì,Vietnamese baguette sandwich,FALSE,FALSE,28,5,0.09,4,0.3,5,0.28
+bánh cuốn,Steamed rice rolls,FALSE,FALSE,45,4,0.16,4,0.28,5,0.47
+bánh tráng trộn,Rice paper salad,FALSE,FALSE,25,5,0.17,4,0.3,5,0.25
+bánh tráng nướng,Grilled rice paper,FALSE,FALSE,55,5,0.15,4,0.36,5,0.21
+bánh bèo,Steamed rice cakes,FALSE,FALSE,40,4,0.27,4,0.16,5,0.35
+bánh chưng,Square glutinous rice cake,FALSE,FALSE,28,5,0.12,4,0.37,5,0.33
+bánh bột lọc,Tapioca dumplings,FALSE,FALSE,45,4,0.19,4,0.23,5,0.37
+cơm tấm,Broken rice with grilled pork chop,FALSE,FALSE,55,5,0.14,4,0.29,5,0.39
+xôi,Sticky rice,FALSE,FALSE,45,5,0.18,4,0.31,5,0.17
+bún chả,Grilled pork with rice vermicelli,FALSE,FALSE,35,4,0.17,4,0.2,5,0.41
+bún thịt nướng,Grilled pork vermicelli bowl,FALSE,FALSE,28,5,0.01,4,0.35,5,0.43
+bánh xèo,Crispy savory pancake,FALSE,FALSE,55,5,0.1,4,0.33,5,0.27
+gỏi cuốn,Fresh spring rolls,FALSE,FALSE,25,5,-0.1,4,0.31,5,0.42
+bánh mì ốp la,Baguette with fried eggs,FALSE,FALSE,45,5,0.24,4,0.44,5,0.15
+bánh bao,Steamed pork bun,FALSE,FALSE,55,5,0.11,4,0.31,5,0.37
+bánh ít,Pyramid sticky rice dumpling,FALSE,FALSE,28,5,0.08,4,0.32,5,0.26
+bánh giầy,Round sticky rice cake,FALSE,FALSE,28,5,0.01,4,0.33,5,0.35
+gỏi khô bò,Green papaya salad with dried beef,FALSE,FALSE,25,5,0.13,4,0.25,5,0.2
+khoai lang luộc,Boiled sweet potato,FALSE,FALSE,35,3,0.06,5,0.12,2,-0
+chôm chôm,Rambutan,FALSE,FALSE,25,3,0.11,5,0.26,2,0.08
+măng cụt,Mangosteen,FALSE,FALSE,25,3,0.19,5,0.31,2,-0.01
+cơm trắng,Steamed white rice,FALSE,FALSE,55,4,0.14,5,0.01,3,-0.09
+chuối,Banana,FALSE,FALSE,25,3,0.35,5,0.48,4,0.4
+cam,Orange,FALSE,FALSE,25,3,0.35,5,0.42,4,0.35
+dưa hấu,Watermelon,FALSE,FALSE,15,3,0.27,5,0.47,4,0.41
+xoài,Mango,FALSE,FALSE,20,3,0.38,5,0.53,4,0.53
+ổi,Guava,FALSE,FALSE,25,3,0.3,5,0.39,4,0.35
+táo,Apple,FALSE,FALSE,20,3,0.35,5,0.46,4,0.35
+thanh long,Dragon fruit,FALSE,FALSE,20,3,0.3,5,0.45,4,0.29
+đu đủ,Papaya,FALSE,FALSE,15,3,0.33,5,0.45,4,0.4
+nho,Grapes,FALSE,FALSE,20,3,0.25,5,0.41,4,0.25
+dứa,Pineapple,FALSE,FALSE,20,3,0.43,5,0.52,4,0.49
+ngô luộc,Boiled corn,FALSE,FALSE,45,3,0.12,5,0.16,4,0.09
+nhãn,Longan,FALSE,FALSE,25,3,0.4,5,0.48,4,0.49
+sầu riêng,Durian,FALSE,FALSE,25,3,0.24,5,0.39,4,0.29
+vải,Lychee,FALSE,FALSE,20,3,0.42,5,0.53,4,0.54
+bưởi,Pomelo,FALSE,FALSE,20,3,0.42,5,0.53,4,0.55

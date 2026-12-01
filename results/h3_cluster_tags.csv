@@ -1,0 +1,6 @@
+cluster,label,profile,weather_expectation,reference,n_dishes,examples
+1,Light cold drinks,"Liquid ~100%, ~36 kcal/100 g, mostly iced","Rain -, heat +",H3; Chen et al. (2026),12,Hot green tea; Beer; Limeade; Iced tea
+2,Hot soup-based dishes,"Liquid ~60%, served ~75 C, ~72 kcal/100 g","Rain +, heat -","H3; Morakinyo et al. (2019): rain does not reliably cool, so any rain link may be behavioural",18,Chicken phở; Vietnamese sour soup; Crab noodle soup; Chicken porridge
+3,Sweet/milky drinks & desserts,"High sugar, mostly cold, liquid ~90%",No clear direction,"Leshem (2017): lower sweet preference in summer, but cold items may rise in heat",17,Fresh coconut water; Soy milk; Yogurt; Drinking yogurt
+4,Savory solid food,"Solid, ~198 kcal/100 g, high protein and sodium",Heat -,Chen et al. (2026): heat lowers protein and meat intake,34,Fried chicken; Fried spring rolls; Vietnamese pork sausage; Stir-fried beef with onions
+5,Fruit & plain starch,"Fruit, plain rice, boiled corn and sweet potato; low fat and sodium",No clear direction,"Harvest timing may drive search (supply, not appetite)",19,Boiled sweet potato; Rambutan; Mangosteen; Steamed white rice
