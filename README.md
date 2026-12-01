@@ -45,9 +45,10 @@ No platform order data (e.g. food delivery apps) is used.
   favored traditional dishes and underrepresented dishes common in younger people's
   daily diets. Weighting by age group reduces this bias.
 - **Heavy rain defined as ≥ 10 mm per day.** This follows the standard "heavy
-  precipitation day" index (ETCCDI R10mm). In hot, humid cities, light rain can make
-  conditions stuffier, while heavier rain is more likely to cool (Huang, Wang &
-  Chen, 2024; Acero et al., 2024).
+  precipitation day" index ([ETCCDI R10mm](https://etccdi.pacificclimate.org/list_27_indices.shtml)).
+  In hot, humid cities, light rain can make conditions stuffier, while heavier rain
+  is more likely to cool ([Huang, Wang & Chen, 2024](https://doi.org/10.1080/10106049.2024.2306276);
+  [Acero et al., 2024](https://doi.org/10.1016/j.uclim.2024.102051)).
 - **Weather anomalies instead of raw values.** Each month is compared with the usual
   conditions for that calendar month in that city. This asks whether a month was
   wetter or hotter *than usual*, which separates weather from seasonal patterns such
@@ -55,8 +56,9 @@ No platform order data (e.g. food delivery apps) is used.
   compare seasons.
 - **2020–2021 excluded.** Vietnam's four COVID-19 waves brought nationwide
   distancing in 2020 and strict regional lockdowns in 2021, which changed food
-  access and eating habits (Pham et al., 2020; Do & Nguyen, 2022). Restrictions were
-  lifted under Resolution 128/NQ-CP (October 2021).
+  access and eating habits ([Pham et al., 2020](https://doi.org/10.3389/fnut.2020.581043);
+  [Do & Nguyen, 2022](https://so03.tci-thaijo.org/index.php/mekongjournal/article/view/255958)).
+  Restrictions were lifted under [Resolution 128/NQ-CP](https://english.luatvietnam.vn/resolution-no-128-nq-cp-promulgating-the-interim-regulation-on-safe-and-flexible-adaptation-and-effective-c-210876-doc1.html) (October 2021).
 - **Tết (Lunar New Year).** Tết moves between January and February and changes food
   demand for about two weeks. Each dish gets its own Tết effect, based on the share
   of each month's days within ±7 days of Tết.
@@ -79,7 +81,7 @@ No platform order data (e.g. food delivery apps) is used.
   analyzed, but the test was not preregistered, and many cluster and dish
   comparisons were made. Effects are small and should be read as suggestive.
 - **Rain effects may not be thermal.** Rain does not reliably cool hot, humid cities
-  (Morakinyo et al., 2019). An association between rain and soup interest may reflect
+  ([Morakinyo et al., 2019](https://doi.org/10.1007/s00484-018-1634-z)). An association between rain and soup interest may reflect
   behavior, such as staying indoors or ordering delivery, rather than body
   temperature. Air conditioning may also weaken any heat effect.
 - **Serving temperature is coded once per dish.** Some drinks are served hot in
@@ -89,3 +91,13 @@ No platform order data (e.g. food delivery apps) is used.
 - **No experimental element.** The design cannot separate physiology from habit or
   culture. A stronger test would track individuals' food choices against
   hour-by-hour weather, for example through consumption diaries.
+
+## References
+
+- Acero, J. A., Kestel, P., Dang, H. T., & Norford, L. K. (2024). Impact of rainfall on air temperature, humidity and thermal comfort in tropical urban parks. *Urban Climate*, 56, 102051. https://doi.org/10.1016/j.uclim.2024.102051
+- Do, & Nguyen (2022). Food Issues in the Context of the COVID-19 Pandemic: A Study of Ho Chi Minh City, Vietnam. *Journal of Mekong Societies*. https://so03.tci-thaijo.org/index.php/mekongjournal/article/view/255958
+- ETCCDI (Expert Team on Climate Change Detection and Indices). Definitions of the 27 core indices. https://etccdi.pacificclimate.org/list_27_indices.shtml
+- Government of Vietnam (2021). Resolution 128/NQ-CP on the interim regulation on safe and flexible adaptation to and effective control of COVID-19. https://english.luatvietnam.vn/resolution-no-128-nq-cp-promulgating-the-interim-regulation-on-safe-and-flexible-adaptation-and-effective-c-210876-doc1.html
+- Huang, C.-H., Wang, C.-H., & Chen, S.-H. (2024). Quantifying influence of rainfall events on outdoor thermal comfort in subtropical dense urban areas. *Geocarto International*, 39(1), 2306276. https://doi.org/10.1080/10106049.2024.2306276
+- Morakinyo, T. E., Ogungbenro, S. B., Abolude, A. T., & Akinsanola, A. A. (2019). Quantifying the effect of rain events on outdoor thermal comfort in a high-density city, Hong Kong. *International Journal of Biometeorology*, 63, 19–27. https://doi.org/10.1007/s00484-018-1634-z
+- Pham, et al. (2020). Healthy Dietary Intake Behavior Potentially Modifies the Negative Effect of COVID-19 Lockdown on Depression: A Hospital and Health Center Survey. *Frontiers in Nutrition*, 7, 581043. https://doi.org/10.3389/fnut.2020.581043
